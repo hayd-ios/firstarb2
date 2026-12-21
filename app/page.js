@@ -1,11 +1,34 @@
-import Image from "next/image";
 import Hero from "./components/hero";
-import Navbar from "./components/navbar";
 import StatsSection from "./components/stats-section";
 import ServicesSection from "./components/services-section";
 import TrustSection from "./components/trust-section";
 import FAQSection from "./components/faq-section";
 import ContactSection from "./components/contact-section";
+
+export const metadata = {
+  // Absolute, so the root "%s | First Arb" template is not applied twice.
+  title: { absolute: "Tree Surgeon Cheltenham & Gloucester | First Arb" },
+  description:
+    "Local tree surgeons in Cheltenham and Gloucester. Tree removal, crown work, hedges, deadwooding and emergency work. Free quotes — call 01452 904720.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: "Tree Surgeon Cheltenham & Gloucester | First Arb",
+    description:
+      "Local tree surgeons in Cheltenham and Gloucester. Tree removal, crown work, hedges, deadwooding and emergency work. Free quotes — call 01452 904720.",
+    url: "https://firstarb.co.uk",
+    siteName: "First Arb Tree Services",
+    locale: "en_GB",
+    type: "website",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "First Arb tree surgery work in Gloucestershire",
+      },
+    ],
+  },
+};
 
 export default function Home() {
   return (

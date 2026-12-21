@@ -1,5 +1,22 @@
 import React from "react"
 
+export const metadata = {
+  title: "Privacy Policy",
+  description:
+    "How First Arb Tree Services handles the information you give us when you ask for a tree surgery quote or contact us.",
+  alternates: { canonical: "/privacy-policy" },
+  openGraph: {
+    title: "Privacy Policy | First Arb",
+    description:
+      "How First Arb Tree Services handles the information you give us when you ask for a tree surgery quote or contact us.",
+    url: "https://firstarb.co.uk/privacy-policy",
+    siteName: "First Arb Tree Services",
+    locale: "en_GB",
+    type: "website",
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "First Arb tree surgery work in Gloucestershire" }],
+  },
+}
+
 export default function PrivacyPolicy() {
     return (
       <main className="bg-white text-gray-900 pt-20">

@@ -1,4 +1,5 @@
 import React from 'react'
+import Link from 'next/link'
 
 const ContactSection = () => {
   return (
@@ -17,8 +18,8 @@ const ContactSection = () => {
             </div>
             <div className="md:w-2/3">
               <p className="text-lg text-gray-600 leading-relaxed">
-                Contact us for a free consultation and quote. We serve Cheltenham and surrounding 
-                areas with professional tree surgery services.
+                Contact us for a free, no-obligation quote. Tell us what you have got and
+                where you are, and we will arrange a time to come and look.
               </p>
             </div>
           </div>
@@ -28,7 +29,8 @@ const ContactSection = () => {
             {/* Map */}
             <div className="bg-gray-100 rounded-3xl overflow-hidden aspect-square md:aspect-auto">
               <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d39852.83665805776!2d-2.0955!3d51.8979!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4871068c82498925%3A0x7a02e3fdc6eb25e9!2sCheltenham!5e0!3m2!1sen!2suk!4v1647901234567!5m2!1sen!2suk" 
+                src="https://www.google.com/maps?q=Wood%20Lane%2C%20Down%20Hatherley%2C%20Gloucester%20GL2%209QB&output=embed"
+                title="Map showing First Arb at Wood Lane, Down Hatherley, Gloucester" 
                 width="100%" 
                 height="100%" 
                 style={{ border: 0 }} 
@@ -76,8 +78,8 @@ const ContactSection = () => {
                   </div>
                   <div>
                     <h3 className="font-medium text-gray-900 mb-1">Location</h3>
-                    <p className="text-gray-600">Serving Cheltenham and surrounding areas</p>
-                    <p className="text-gray-600">Gloucestershire, GL50</p>
+                    <p className="text-gray-600">First Arb Tree Services</p>
+                    <p className="text-gray-600">Wood Lane, Down Hatherley, Gloucester GL2 9QB</p>
                   </div>
                 </div>
               </div>
@@ -102,6 +104,27 @@ const ContactSection = () => {
                     24/7 Emergency Service Available
                   </p>
                 </div>
+              </div>
+
+              {/* Areas Covered */}
+              <div className="border-t border-gray-200 pt-8">
+                <h3 className="font-medium text-gray-900 mb-4">Areas We Cover</h3>
+                <ul className="grid grid-cols-2 gap-2">
+                  {[
+                    ['Cheltenham', '/tree-surgeon-cheltenham'],
+                    ['Gloucester', '/tree-surgeon-gloucester'],
+                    ['Tewkesbury', '/tree-surgeon-tewkesbury'],
+                    ['Stroud', '/tree-surgeon-stroud'],
+                    ['Cirencester', '/tree-surgeon-cirencester'],
+                    ['The Cotswolds', '/tree-surgeon-cotswolds'],
+                  ].map(([area, href]) => (
+                    <li key={href}>
+                      <Link href={href} className="text-gray-600 hover:text-green-600 transition-colors">
+                        Tree surgeon in {area}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
               </div>
             </div>
           </div>

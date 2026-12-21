@@ -1,26 +1,22 @@
 import React from 'react'
-import Image from 'next/image'
 import Link from 'next/link'
 
-const testimonials = [
+// Evidenced trust points only. No testimonials are quoted here: customers are
+// pointed at the real Google reviews instead (count/star rating deliberately
+// not stated, so it can never go stale on the page).
+const trustPoints = [
   {
-    quote: "Excellent service from start to finish. The team was professional, efficient, and left our property spotless.",
-    author: "Sarah Thompson",
-    role: "Homeowner in Cheltenham",
-    rating: 5
+    title: "On Cheltenham Borough Council's list",
+    text: "First Arb is listed on Cheltenham Borough Council's tree surgeons page. A lot of our work is in Cheltenham, where many trees are protected — if yours is, it does not mean nothing can be done. It means the work needs to be applied for properly, and that is part of what we do.",
   },
   {
-    quote: "FirstArb handled our emergency tree removal quickly and safely. Highly recommend their services.",
-    author: "James Wilson",
-    role: "Property Manager",
-    rating: 5
+    title: "Free planning applications",
+    text: "We handle Tree Preservation Order (TPO) and conservation-area applications ourselves, free of charge, including submitting the planning paperwork — and we wait for the decision before starting work.",
   },
   {
-    quote: "Regular maintenance of our commercial property's trees has never been easier. Great team to work with.",
-    author: "Michael Roberts",
-    role: "Business Owner",
-    rating: 5
-  }
+    title: "Who we work for",
+    text: "Homeowners, the NHS, Bupa, schools, parish councils and various property management companies. Whether it is one tree in a back garden or a full site, the approach is the same: look at it properly, agree the price before we start, do the work safely, and leave the place tidy.",
+  },
 ]
 
 const accreditations = [
@@ -33,7 +29,7 @@ const accreditations = [
       )
     },
     {
-      name: "Trading Standards Approved",
+      name: "£5m Public Liability",
       icon: (
         <svg className="w-10 h-10 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
@@ -41,7 +37,7 @@ const accreditations = [
       )
     },
     {
-      name: "Fully Insured",
+      name: "Registered Waste Carrier",
       icon: (
         <svg className="w-10 h-10 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
@@ -49,7 +45,7 @@ const accreditations = [
       )
     },
     {
-      name: "Environmental Care",
+      name: "Trading Since August 2020",
       icon: (
         <svg className="w-10 h-10 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
@@ -75,28 +71,32 @@ const TrustSection = () => {
             </div>
             <div className="md:w-2/3">
               <p className="text-lg text-gray-600 leading-relaxed">
-                With years of experience serving Cheltenham and surrounding areas, we've built 
-                our reputation on reliability, expertise, and exceptional customer service.
+                Nik Mawdsley has 31 years&apos; experience as an arborist, and runs First Arb
+                with business partner Craig Pascoe. We are NPTC qualified, fully insured with
+                £5 million public liability cover, and a registered waste carrier — so
+                everything we take away is dealt with properly. When we finish a job, we
+                clear up after ourselves. That is part of the job, not an extra.
+              </p>
+              <p className="text-lg text-gray-600 leading-relaxed mt-6">
+                <a
+                  href="https://search.google.com/local/writereview?placeid=ChIJE326C6kFcUgRHFvvl9Sy_3o"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-green-600 hover:text-green-700 font-medium"
+                >
+                  Read our Google reviews
+                </a>
+                {' '}— real reviews from real customers, on Google rather than quoted here.
               </p>
             </div>
           </div>
 
-          {/* Testimonials */}
+          {/* Trust points */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {testimonials.map((testimonial, index) => (
+            {trustPoints.map((point, index) => (
               <div key={index} className="bg-gray-50 rounded-3xl p-8 relative">
-                <div className="flex gap-1 mb-6">
-                  {[...Array(testimonial.rating)].map((_, i) => (
-                    <svg key={i} className="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                    </svg>
-                  ))}
-                </div>
-                <p className="text-gray-600 mb-6 leading-relaxed">"{testimonial.quote}"</p>
-                <div>
-                  <div className="font-medium text-gray-900">{testimonial.author}</div>
-                  <div className="text-sm text-gray-500">{testimonial.role}</div>
-                </div>
+                <h3 className="text-xl font-medium text-gray-900 mb-4">{point.title}</h3>
+                <p className="text-gray-600 leading-relaxed">{point.text}</p>
               </div>
             ))}
           </div>
@@ -105,10 +105,10 @@ const TrustSection = () => {
           <div className="border-t border-gray-200 pt-16">
             <div className="text-center mb-12">
               <h3 className="text-2xl font-normal text-gray-900 mb-4">
-                Our Accreditations
+                Qualified and Insured
               </h3>
               <p className="text-gray-600">
-                Certified professionals you can trust
+                The paperwork, in plain English
               </p>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8 items-center">
@@ -131,7 +131,7 @@ const TrustSection = () => {
                   Need expert tree care?
                 </h3>
                 <p className="text-green-50">
-                  Get in touch for a free, no-obligation quote today.
+                  Get in touch for a free, no-obligation quote today — call 01452 904720.
                 </p>
               </div>
               <Link href="/contact" className="bg-white text-green-600 px-8 py-4 rounded-full hover:bg-green-50 transition-colors">

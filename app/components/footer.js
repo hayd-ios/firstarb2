@@ -6,15 +6,17 @@ const Footer = () => {
     <footer className="bg-gray-900">
       <div className="max-w-[1600px] mx-auto px-8">
         {/* Main Footer */}
-        <div className="py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+        <div className="py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12">
           {/* Company Info */}
           <div className="space-y-6">
             <Link href="/" className="text-2xl font-medium text-white">
-              FirstArb
+              First Arb
             </Link>
             <p className="text-gray-400 leading-relaxed">
-              Professional tree surgery services in Cheltenham and surrounding areas. 
-              Fully qualified and insured arborists.
+              First Arb Tree Services, Wood Lane, Down Hatherley, Gloucester GL2 9QB.
+              Tree surgeons in Cheltenham, Gloucester and across Gloucestershire, trading
+              since August 2020. NPTC qualified, £5 million public liability cover,
+              registered waste carrier.
             </p>
             <div className="flex space-x-4">
             <a 
@@ -51,9 +53,24 @@ const Footer = () => {
             <h3 className="text-white font-medium mb-6">Services</h3>
             <ul className="space-y-4">
               <li><Link href="/services/tree-removal" className="text-gray-400 hover:text-white transition-colors">Tree Removal</Link></li>
-              <li><Link href="/services/crown-reduction" className="text-gray-400 hover:text-white transition-colors">Crown Management</Link></li>
+              <li><Link href="/services/crown-management" className="text-gray-400 hover:text-white transition-colors">Crown Management</Link></li>
               <li><Link href="/services/emergency" className="text-gray-400 hover:text-white transition-colors">Emergency Services</Link></li>
               <li><Link href="/services/stump-removal" className="text-gray-400 hover:text-white transition-colors">Stump Removal</Link></li>
+              <li><Link href="/services/hedge-care" className="text-gray-400 hover:text-white transition-colors">Hedge &amp; Shrub Care</Link></li>
+              <li><Link href="/services/site-clearance" className="text-gray-400 hover:text-white transition-colors">Site Clearance</Link></li>
+            </ul>
+          </div>
+
+          {/* Areas */}
+          <div>
+            <h3 className="text-white font-medium mb-6">Areas We Cover</h3>
+            <ul className="space-y-4">
+              <li><Link href="/tree-surgeon-cheltenham" className="text-gray-400 hover:text-white transition-colors">Tree Surgeon Cheltenham</Link></li>
+              <li><Link href="/tree-surgeon-gloucester" className="text-gray-400 hover:text-white transition-colors">Tree Surgeon Gloucester</Link></li>
+              <li><Link href="/tree-surgeon-tewkesbury" className="text-gray-400 hover:text-white transition-colors">Tree Surgeon Tewkesbury</Link></li>
+              <li><Link href="/tree-surgeon-stroud" className="text-gray-400 hover:text-white transition-colors">Tree Surgeon Stroud</Link></li>
+              <li><Link href="/tree-surgeon-cirencester" className="text-gray-400 hover:text-white transition-colors">Tree Surgeon Cirencester</Link></li>
+              <li><Link href="/tree-surgeon-cotswolds" className="text-gray-400 hover:text-white transition-colors">Tree Surgeon Cotswolds</Link></li>
             </ul>
           </div>
 
@@ -73,6 +90,10 @@ const Footer = () => {
                 <span className="block text-sm">Emergency 24/7</span>
                 07821 908487
               </li>
+              <li className="text-gray-400">
+                <span className="block text-sm">Address</span>
+                Wood Lane, Down Hatherley, Gloucester GL2 9QB
+              </li>
             </ul>
           </div>
         </div>
@@ -81,7 +102,13 @@ const Footer = () => {
         <div className="border-t border-gray-800 py-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="text-gray-400 text-sm">
-              © {new Date().getFullYear()} FirstArb. All rights reserved.
+              © {new Date().getFullYear()} First Arb Tree Services. All rights reserved.
+              <span className="block sm:inline sm:ml-2 text-gray-500">
+                Website by Hayden —{' '}
+                <a href="https://amzn.eu/d/07fyUSj7" target="_blank" rel="noopener" className="hover:text-white transition-colors underline">
+                  see his books on Amazon
+                </a>
+              </span>
             </div>
             <div className="flex space-x-6 text-sm">
               <Link href="/privacy-policy" className="text-gray-400 hover:text-white transition-colors">

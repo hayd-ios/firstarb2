@@ -10,7 +10,7 @@ const Navbar = () => {
     <nav className="fixed w-full z-50 bg-gray-50">
       <div className="max-w-[1600px] mx-auto px-8">
         <div className="flex justify-between items-center h-20">
-          <Link href="/" className="text-2xl font-medium">
+          <Link href="/" aria-label="First Arb Tree Services — home" className="text-2xl font-medium">
             <span className="text-green-500 font-bold">First</span>
             <span className="text-gray-900">Arb</span>
           </Link>
@@ -20,6 +20,7 @@ const Navbar = () => {
             <Link href="/services" className="text-gray-600 hover:text-gray-900">Services</Link>
             <Link href="/about" className="text-gray-600 hover:text-gray-900">About</Link>
             <Link href="/gallery" className="text-gray-600 hover:text-gray-900">Gallery</Link>
+            <Link href="/blog" className="text-gray-600 hover:text-gray-900">Blog</Link>
             <Link href="/contact" className="text-gray-600 hover:text-gray-900">Contact</Link>
             <Link 
               href="/quote" 
@@ -74,6 +75,7 @@ const Navbar = () => {
             >
               Gallery
             </Link>
+            <Link href="/blog" className="text-gray-600 hover:text-gray-900 py-2" onClick={() => setIsMenuOpen(false)}>Blog</Link>
             <Link 
               href="/contact" 
               className="text-gray-600 hover:text-gray-900 py-2"

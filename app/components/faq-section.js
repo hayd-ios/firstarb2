@@ -9,23 +9,27 @@ const faqs = [
   },
   {
     question: "Are you fully insured?",
-    answer: "Yes, we carry comprehensive insurance coverage including public liability and professional indemnity insurance for all tree surgery work we undertake."
+    answer: "Yes. We are NPTC qualified and fully insured, with £5 million public liability cover, and we are a registered waste carrier."
   },
   {
     question: "How quickly can you respond to emergency tree work?",
-    answer: "We offer 24/7 emergency response for urgent tree work. In most cases, we can be on-site within 2 hours for emergency situations in the Cheltenham area."
+    answer: "Our emergency mobile, 07821 908487, is answered 24 hours a day, 7 days a week. How quickly we can get to you depends on where you are and how bad the storm has been — we take the most dangerous jobs first and will give you a realistic time when you call."
   },
   {
     question: "Do you clear away all waste after tree work?",
-    answer: "Yes, we provide complete site clearance after all tree work. We recycle wood waste where possible and ensure your property is left clean and tidy."
+    answer: "Yes. Clearing up is part of every job. We are a registered waste carrier, so everything we take away is dealt with properly, and we leave the site tidy. If you want to keep logs for firewood, just say so."
   },
   {
     question: "Do I need permission to remove a tree?",
-    answer: "Some trees are protected by Tree Preservation Orders (TPOs) or are in Conservation Areas. We can help check if you need permission and assist with the application process."
+    answer: "Many trees in Cheltenham are protected by a Tree Preservation Order (TPO) or sit in a conservation area. We handle the planning application for you free of charge, including submitting the paperwork, and wait for the decision before starting work."
+  },
+  {
+    question: "Can you remove the stump too?",
+    answer: "Stump grinding can be arranged through First Arb, priced and booked in alongside the rest of your tree work — or for a stump that has been sitting there for years. Just ask when you call."
   },
   {
     question: "What areas do you cover?",
-    answer: "We primarily serve Cheltenham and surrounding areas in Gloucestershire, including Gloucester, Tewkesbury, Stroud, and the Cotswolds."
+    answer: "We are based at Wood Lane, Down Hatherley, Gloucester, and work across Cheltenham, Gloucester, Tewkesbury, Stroud, Cirencester and the Cotswolds."
   }
 ]
 

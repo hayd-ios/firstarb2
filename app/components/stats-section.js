@@ -8,27 +8,34 @@ const StatsSection = () => {
           {/* Top Section with Title */}
           <div className="flex flex-col md:flex-row gap-8 md:gap-16">
             <h2 className="text-3xl md:text-4xl font-normal text-gray-900 md:w-1/3 leading-tight">
-              Trusted by Cheltenham's homeowners and businesses
+              Local tree surgeons, based in Down Hatherley
             </h2>
             <p className="text-lg text-gray-600 md:w-2/3 leading-relaxed">
-              With over a decade of experience in professional tree surgery, we combine expertise 
-              with cutting-edge techniques to deliver exceptional results for every project.
+              First Arb Tree Services is based at Wood Lane, Down Hatherley, Gloucester
+              GL2 9QB, and works across Cheltenham, Gloucester, Tewkesbury, Stroud,
+              Cirencester and the Cotswolds. The business is run by Nik Mawdsley, an
+              arborist with 31 years&apos; experience, together with business partner Craig
+              Pascoe. First Arb has been trading since August 2020, for homeowners, the NHS,
+              Bupa, schools, parish councils and various property management companies.
+              If you are not sure what your tree needs, say so when you call — we will come
+              and look, talk it through in plain English, and give you a free,
+              no-obligation quote.
             </p>
           </div>
 
           {/* Stats Grid */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="border border-gray-200 rounded-2xl p-8 hover:border-green-500 transition-colors">
-              <div className="text-4xl font-light text-gray-900 mb-4">15+</div>
-              <div className="text-lg text-gray-600">Years of Experience</div>
+              <div className="text-4xl font-light text-gray-900 mb-4">2020</div>
+              <div className="text-lg text-gray-600">Trading since August 2020</div>
             </div>
             <div className="border border-gray-200 rounded-2xl p-8 hover:border-green-500 transition-colors">
-              <div className="text-4xl font-light text-gray-900 mb-4">2,500+</div>
-              <div className="text-lg text-gray-600">Projects Completed</div>
+              <div className="text-4xl font-light text-gray-900 mb-4">31 years</div>
+              <div className="text-lg text-gray-600">Nik&apos;s experience as an arborist</div>
             </div>
             <div className="border border-gray-200 rounded-2xl p-8 hover:border-green-500 transition-colors">
-              <div className="text-4xl font-light text-gray-900 mb-4">100%</div>
-              <div className="text-lg text-gray-600">Client Satisfaction</div>
+              <div className="text-4xl font-light text-gray-900 mb-4">£5m</div>
+              <div className="text-lg text-gray-600">Public liability cover</div>
             </div>
           </div>
 
@@ -45,7 +52,7 @@ const StatsSection = () => {
               </svg>
               <h3 className="text-xl font-medium text-gray-900">Fully Insured</h3>
               <p className="text-gray-600 leading-relaxed">
-                Comprehensive insurance coverage for complete peace of mind on every project.
+                NPTC qualified and fully insured, with £5 million public liability cover on every job.
               </p>
             </div>
             <div className="space-y-4">
@@ -57,9 +64,9 @@ const StatsSection = () => {
               >
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 10V3L4 14h7v7l9-11h-7z" />
               </svg>
-              <h3 className="text-xl font-medium text-gray-900">Fast Response</h3>
+              <h3 className="text-xl font-medium text-gray-900">24/7 Emergency Work</h3>
               <p className="text-gray-600 leading-relaxed">
-                Quick response times for emergencies and flexible scheduling for all services.
+                Storm damage or a dangerous tree? Our emergency mobile is 07821 908487, day or night.
               </p>
             </div>
             <div className="space-y-4">
@@ -71,9 +78,10 @@ const StatsSection = () => {
               >
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 11c0 3.517-1.009 6.799-2.753 9.571m-3.44-2.04l.054-.09A13.916 13.916 0 008 11a4 4 0 118 0c0 1.017-.07 2.019-.203 3m-2.118 6.844A21.88 21.88 0 0015.171 17m3.839 1.132c.645-2.266.99-4.659.99-7.132A8 8 0 008 4.07M3 15.364c.64-1.319 1-2.8 1-4.364 0-1.457.39-2.823 1.07-4" />
               </svg>
-              <h3 className="text-xl font-medium text-gray-900">Eco-Friendly</h3>
+              <h3 className="text-xl font-medium text-gray-900">Cleared Up Properly</h3>
               <p className="text-gray-600 leading-relaxed">
-                Environmentally conscious approaches to tree care and waste management.
+                Registered waste carrier, so everything we take away is dealt with properly.
+                Clearing up is part of the job, not an extra.
               </p>
             </div>
           </div>

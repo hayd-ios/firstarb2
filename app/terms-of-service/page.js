@@ -1,5 +1,22 @@
 import React from "react"
 
+export const metadata = {
+  title: "Terms of Service",
+  description:
+    "First Arb Tree Services terms for tree surgery work in Cheltenham, Gloucester and across Gloucestershire.",
+  alternates: { canonical: "/terms-of-service" },
+  openGraph: {
+    title: "Terms of Service | First Arb",
+    description:
+      "First Arb Tree Services terms for tree surgery work in Cheltenham, Gloucester and across Gloucestershire.",
+    url: "https://firstarb.co.uk/terms-of-service",
+    siteName: "First Arb Tree Services",
+    locale: "en_GB",
+    type: "website",
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "First Arb tree surgery work in Gloucestershire" }],
+  },
+}
+
 export default function TermsOfService() {
     return (
       <main className="bg-white text-gray-900 pt-20">
@@ -39,7 +56,7 @@ export default function TermsOfService() {
                 </li>
                 <li className="flex items-start">
                   <span className="text-green-500 mr-2">•</span>
-                  Stump removal and grinding
+                  Stump grinding arranged through a third party (First Arb does not grind stumps in-house)
                 </li>
                 <li className="flex items-start">
                   <span className="text-green-500 mr-2">•</span>
