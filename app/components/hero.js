@@ -9,7 +9,7 @@ const Hero = () => {
         <div className="relative w-full aspect-[4/3] sm:aspect-[21/9] rounded-2xl sm:rounded-3xl overflow-hidden bg-gray-900">
           <Image 
             src="/assets/hero.jpg" 
-            alt="Professional Tree Surgery" 
+            alt="First Arb tree surgery work in Gloucestershire" 
             fill
             className="object-cover opacity-30"
             priority
@@ -21,11 +21,12 @@ const Hero = () => {
                   PROFESSIONAL TREE CARE SERVICES
                 </div>
                 <h1 className="text-2xl sm:text-3xl md:text-5xl lg:text-[4.5rem] font-normal text-white mb-4 sm:mb-6 leading-[1.1] tracking-[-0.02em]">
-                  A better way to care for your trees
+                  Tree Surgeons in Cheltenham &amp; Gloucester
                 </h1>
                 <p className="text-sm sm:text-base md:text-lg text-gray-300 mb-6 sm:mb-8 leading-relaxed max-w-2xl">
-                  Expert tree surgery and maintenance services delivered with precision and care. 
-                  Serving Cheltenham and surrounding areas in Gloucestershire.
+                  A better way to care for your trees. Tree removal, crown work, hedges,
+                  deadwooding and 24/7 emergency work across Gloucestershire — free,
+                  no-obligation quotes.
                 </p>
                 <Link 
                   href="/quote" 

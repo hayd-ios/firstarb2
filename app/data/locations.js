@@ -1,0 +1,261 @@
+// Location page copy, from the agreed SEO pack (scrubbed: no named property-management
+// clients or client sites, stump grinding can be arranged, trading since August 2020).
+export const locations = [
+  {
+    "slug": "tree-surgeon-cheltenham",
+    "key": "cheltenham",
+    "name": "Cheltenham",
+    "title": "Tree Surgeon Cheltenham | First Arb Tree Services",
+    "description": "Tree surgeon in Cheltenham for felling, crown work and hedges. Free quotes, TPO and conservation-area help. Call 01452 904720.",
+    "h1": "Tree Surgeon in Cheltenham",
+    "image": "/assets/seo/climber-high-in-bare-tree.jpg",
+    "imageAlt": "First Arb climber roped high in a tall bare tree",
+    "paragraphs": [
+      "Cheltenham is a regency town full of mature garden trees. Big beeches, limes, oaks and conifers sit behind high walls and in small front gardens. Many of them are covered by Tree Preservation Orders, or they stand in conservation areas. That is normal here, and it is work we do every week.",
+      "First Arb Tree Services is run by Nik Mawdsley, an arborist with 31 years' experience. First Arb has been trading since August 2020. We are based at Wood Lane Nursery, Wood Lane, Down Hatherley, Gloucester, and Cheltenham is one of our main working areas. We also work for Cheltenham Borough Council and at Cheltenham General Hospital, alongside domestic customers across the town.",
+      "We do the full range of tree work. That means tree felling and removal, crown reduction, crown thinning and crown lifting, deadwooding, hedge trimming, planting, and site clearance. If a tree has come down in a storm, call our mobile on 07821 908487. That number is answered 24 hours a day, seven days a week, for emergency work. Stump grinding can be arranged too, if you need the stump taken out as well.",
+      "Planning paperwork is often the part people worry about most. If your tree has a TPO on it, or it stands in a conservation area, you cannot just cut it. We handle the paperwork for you — the application if it has a TPO, or the six weeks' notice if it is in a conservation area — and submit it to the council. We know the process, and we know what the council expects to see.",
+      "Every job starts the same way. We come out, look at the tree, talk through what you want, and give you a free, no-obligation quote in writing. Our public liability insurance is sent with the quotation as standard. We are NPTC qualified, fully insured with public liability and professional indemnity cover, and a registered waste carrier, so everything we take away is disposed of properly.",
+      "Cheltenham gardens are often tight for access, with narrow side passages and neighbours close by. We are used to that. We work cleanly, we clear up properly, and we leave the garden as we found it. If a tree needs a climber rather than a MEWP (mobile elevating work platform — a cherry picker), we have that covered too.",
+      "We are rated five stars on Google. That matters to us, because most of our work in Cheltenham comes from people who have used us before, or from a neighbour who saw us working down the road.",
+      "If you have a tree that is getting too big, blocking light, dropping deadwood, or causing worry in high winds, get in touch. Call 01452 904720 or email trees@firstarb.co.uk for a free, no-obligation quote."
+    ],
+    "faqs": [
+      {
+        "question": "Do I need permission to cut a tree in Cheltenham?",
+        "answer": "Often, yes. Many Cheltenham trees have a TPO or sit in a conservation area. We check this for you and submit the application if one is needed."
+      },
+      {
+        "question": "How much does tree removal cost in Cheltenham?",
+        "answer": "It depends on the size of the tree, access and what needs taking away. We visit, look at the job and give a free written quote. There is no charge for the visit."
+      },
+      {
+        "question": "Do you clear up after the job?",
+        "answer": "Yes. We take the timber and brash away unless you want to keep it, and we leave the garden tidy."
+      },
+      {
+        "question": "Can you deal with a storm-damaged tree quickly?",
+        "answer": "Yes. Call 07821 908487 at any time. That is our 24/7 emergency number for dangerous or fallen trees."
+      },
+      {
+        "question": "Are you insured?",
+        "answer": "Yes. We are fully insured with public liability and professional indemnity cover, and we send our insurance with the quotation."
+      }
+    ]
+  },
+  {
+    "slug": "tree-surgeon-gloucester",
+    "key": "gloucester",
+    "name": "Gloucester",
+    "title": "Tree Surgeon Gloucester | First Arb Tree Services",
+    "description": "Local tree surgeon in Gloucester for felling, crown work, hedges and stumps. Based at Down Hatherley. Free quotes. Call 01452 904720.",
+    "h1": "Tree Surgeon in Gloucester",
+    "image": "/assets/seo/google-09-climber-gloucester-cathedral.jpg",
+    "imageAlt": "First Arb climber in red atop a tall bare pole in front of Gloucester Cathedral",
+    "paragraphs": [
+      "We are based in Gloucester, at Wood Lane Nursery, Wood Lane, Down Hatherley, Gloucester GL2 9QB. That puts us right on the doorstep for work across the city, from Quedgeley and Kingsway to the centre, Tuffley, Abbeymead, Longlevens and Barnwood. We are local, we know the roads, and we can usually get to you quickly.",
+      "First Arb Tree Services is run by Nik Mawdsley, an arborist with 31 years' experience. First Arb has been trading since August 2020. Nik works alongside business partner Craig Pascoe and regular subbie Nathan Lewis. We work for domestic customers, schools and academy trusts, local councils, various property management companies, and the NHS and Bupa.",
+      "Our work covers the lot. Tree felling and removal, crown reduction, crown thinning and crown lifting, deadwooding, hedge trimming, planting, and site clearance. Stump grinding can be arranged too, if you need the stump taken out as well.",
+      "If a tree is protected, we sort the paperwork. Gloucester has its share of Tree Preservation Orders and conservation areas. If your tree has a TPO, or it stands in a conservation area, we check the position and submit the application to the council for you.",
+      "Storm damage does not wait for office hours. If a tree has fallen or is hanging dangerously, call our mobile on 07821 908487. That is our 24/7 emergency number. We will make it safe first, then talk through the longer-term fix.",
+      "Every job starts with a visit and a free, no-obligation quote in writing. We look at the tree, talk through your options, and price it properly. There are no surprises later. Our public liability insurance is sent with the quotation as standard. We are NPTC qualified, fully insured with public liability and professional indemnity cover, and a registered waste carrier.",
+      "Gloucester gardens vary a lot. Some are small and tight for access. Others are large, with mature oaks and conifers that have been left for years. Either way, we work cleanly and clear up properly. Timber and brash are taken away unless you want to keep the logs. We leave the garden as we found it.",
+      "We are rated five stars on Google. A lot of our Gloucester work comes from repeat customers and recommendations, which is how we like it.",
+      "If you need a tree surgeon in Gloucester, get in touch. Call 01452 904720 or email trees@firstarb.co.uk for a free, no-obligation quote."
+    ],
+    "faqs": [
+      {
+        "question": "Are you based in Gloucester?",
+        "answer": "Yes. Our yard is at Wood Lane Nursery, Wood Lane, Down Hatherley, Gloucester GL2 9QB."
+      },
+      {
+        "question": "Do you work in Quedgeley?",
+        "answer": "Yes. Quedgeley is one of our regular areas."
+      },
+      {
+        "question": "Do I need permission to cut a tree in Gloucester?",
+        "answer": "It depends. Some trees have a TPO or sit in a conservation area. We check and, if needed, submit the application for you."
+      },
+      {
+        "question": "How much does it cost to remove a tree?",
+        "answer": "It depends on size, access and disposal. We visit and give a free written quote, with no obligation."
+      },
+      {
+        "question": "Do you deal with storm-damaged trees?",
+        "answer": "Yes. Call 07821 908487 any time, day or night, for emergency tree work."
+      }
+    ]
+  },
+  {
+    "slug": "tree-surgeon-tewkesbury",
+    "key": "tewkesbury",
+    "name": "Tewkesbury",
+    "title": "Tree Surgeon Tewkesbury | First Arb Tree Services",
+    "description": "Tree surgeon in Tewkesbury for felling, crown work, hedges and stumps across town and villages. Free quotes. Call 01452 904720.",
+    "h1": "Tree Surgeon in Tewkesbury",
+    "image": "/assets/seo/felling-large-trunk-garden.jpg",
+    "imageAlt": "First Arb worker on top of a large felled trunk in a garden, with cut logs stacked nearby",
+    "paragraphs": [
+      "Tewkesbury is a market town with a lot of trees around it. There are mature trees in town gardens, along the river, and in the villages and lanes that spread out from the town in every direction. We work across all of it, from a single garden tree in town to larger trees on village plots and rural properties.",
+      "First Arb Tree Services is run by Nik Mawdsley, an arborist with 31 years' experience. First Arb has been trading since August 2020. We are based at Wood Lane Nursery, Wood Lane, Down Hatherley, Gloucester, and Tewkesbury is an easy reach for us. Nik works alongside business partner Craig Pascoe and regular subbie Nathan Lewis.",
+      "We do the full range of tree work. Tree felling and removal, crown reduction, crown thinning and crown lifting, deadwooding, hedge trimming, planting, and site clearance. If a tree has come down in a storm, or a limb is hanging dangerously, call our mobile on 07821 908487. That number is answered 24 hours a day, seven days a week, for emergency work. Stump grinding can be arranged too, if you need the stump taken out as well.",
+      "Village and rural jobs often mean bigger trees and more room to work, but also trees close to outbuildings, fences, power lines and neighbouring land. We take trees down by sectional dismantling where needed, so everything lands where it should. Hedges are a big part of the work out here too, from garden hedges that have grown out of hand to long boundary hedges that need cutting back properly.",
+      "Some trees in and around Tewkesbury are protected. If your tree has a Tree Preservation Order on it, or it stands in a conservation area, you need permission before work starts. We check the position for you and submit the application to the council, and we handle the paperwork as part of the job.",
+      "Every job starts with a visit and a free, no-obligation quote in writing. We look at the tree, talk through your options, and price it properly. Our public liability insurance is sent with the quotation as standard. We are NPTC qualified, fully insured with public liability and professional indemnity cover, and a registered waste carrier, so everything we take away is disposed of properly.",
+      "We work for domestic customers, schools and academy trusts, local councils, various property management companies and the NHS, as well as private householders. Whatever the job, we work cleanly and clear up properly. Timber and brash are taken away unless you want to keep the logs for firewood.",
+      "We are rated five stars on Google. If you have a tree in Tewkesbury, or in one of the villages around it, that needs attention, get in touch. Call 01452 904720 or email trees@firstarb.co.uk for a free, no-obligation quote."
+    ],
+    "faqs": [
+      {
+        "question": "Do you cover the villages around Tewkesbury?",
+        "answer": "Yes. We work across Tewkesbury and the surrounding villages and rural lanes."
+      },
+      {
+        "question": "Can you cut back a long boundary hedge?",
+        "answer": "Yes. Hedge trimming is a regular part of our work, from garden hedges to long boundaries."
+      },
+      {
+        "question": "Do I need permission to cut a tree in Tewkesbury?",
+        "answer": "It depends. Some trees have a TPO or sit in a conservation area. We check and submit the application if one is needed."
+      },
+      {
+        "question": "How much does it cost to remove a tree?",
+        "answer": "It depends on the size of the tree, access and disposal. We visit and give a free written quote, with no obligation."
+      },
+      {
+        "question": "Do you deal with storm-damaged trees?",
+        "answer": "Yes. Call 07821 908487 any time, day or night, for emergency tree work."
+      }
+    ]
+  },
+  {
+    "slug": "tree-surgeon-stroud",
+    "key": "stroud",
+    "name": "Stroud",
+    "title": "Tree Surgeon Stroud | First Arb Tree Services",
+    "description": "Tree surgeon in Stroud for felling, crown work, hedges and stumps on steep, wooded sites. Free quotes. Call 01452 904720.",
+    "h1": "Tree Surgeon in Stroud",
+    "image": "/assets/seo/crown-work-conifer-from-cherry-picker.jpg",
+    "imageAlt": "First Arb climber working in the top of a dense conifer, seen from a MEWP (cherry picker)",
+    "paragraphs": [
+      "Stroud is not flat, and its trees show it. The valleys and steep slopes around the town are thick with woodland, and many gardens sit on a bank, with trees growing above the house, above the road, or above a neighbour's garden. That is the sort of ground we are used to working on.",
+      "First Arb Tree Services is run by Nik Mawdsley, an arborist with 31 years' experience. First Arb has been trading since August 2020. We are based at Wood Lane Nursery, Wood Lane, Down Hatherley, Gloucester, and Stroud is a regular part of our working area. Nik works alongside business partner Craig Pascoe and regular subbie Nathan Lewis.",
+      "Trees on a slope need thinking about. A leaning tree, a tree with a heavy crown on one side, or a dead limb over a path or driveway is a bigger worry when the ground falls away beneath it. We do tree felling and removal, crown reduction, crown thinning and crown lifting, deadwooding, hedge trimming, planting, and site clearance. If a tree has come down in a storm, or looks like it might, call our mobile on 07821 908487. That number is answered 24 hours a day, seven days a week, for emergency work. Stump grinding can be arranged too, if you need the stump taken out as well.",
+      "Access is often the hard part in Stroud. Narrow lanes, steep drives and tight gardens are common. We plan the job around that. Where a machine cannot get in, we climb. Where a tree overhangs a road or a neighbour's land, we take it down by sectional dismantling, in a controlled way, so nothing lands where it should not.",
+      "Some Stroud trees are protected. If your tree has a Tree Preservation Order on it, or it stands in a conservation area, you need permission before work starts. We check the position for you and submit the application to the council, and we handle the paperwork as part of the job.",
+      "Every job starts the same way. We come out, look at the tree and the ground around it, talk through what you want, and give you a free, no-obligation quote in writing. Our public liability insurance is sent with the quotation as standard. We are NPTC qualified, fully insured with public liability and professional indemnity cover, and a registered waste carrier, so everything we remove is disposed of properly.",
+      "We work for domestic customers, schools and academy trusts, local councils, various property management companies and the NHS, as well as private householders. Whatever the site, we work cleanly and clear up properly, taking timber and brash away unless you want to keep it.",
+      "We are rated five stars on Google. If you have a tree in Stroud that is getting too big, blocking light, dropping deadwood, or making you nervous in high winds, get in touch. Call 01452 904720 or email trees@firstarb.co.uk for a free, no-obligation quote."
+    ],
+    "faqs": [
+      {
+        "question": "Do you work on steep gardens in Stroud?",
+        "answer": "Yes. Steep, wooded sites are common in Stroud, and we plan the job around the slope and the access."
+      },
+      {
+        "question": "Can you remove a tree that overhangs a road?",
+        "answer": "Yes. We take it down by sectional dismantling, in a controlled way, so nothing falls where it should not."
+      },
+      {
+        "question": "Do I need permission to cut a tree in Stroud?",
+        "answer": "It depends. Some trees have a TPO or sit in a conservation area. We check and submit the application if one is needed."
+      },
+      {
+        "question": "How much does tree work cost in Stroud?",
+        "answer": "It depends on the size of the tree, the slope and the access. We visit and give a free written quote, with no obligation."
+      },
+      {
+        "question": "Do you deal with storm-damaged trees?",
+        "answer": "Yes. Call 07821 908487 any time, day or night, for emergency tree work."
+      }
+    ]
+  },
+  {
+    "slug": "tree-surgeon-cirencester",
+    "key": "cirencester",
+    "name": "Cirencester",
+    "title": "Tree Surgeon Cirencester | First Arb Tree Services",
+    "description": "Tree surgeon in Cirencester for felling, crown work, hedges and stumps in large gardens. Free quotes. Call 01452 904720.",
+    "h1": "Tree Surgeon in Cirencester",
+    "image": "/assets/seo/google-23-cherry-picker-round-tree.jpg",
+    "imageAlt": "A First Arb worker on a red MEWP (cherry picker) trimming a huge round tree in a tidy garden",
+    "paragraphs": [
+      "Cirencester is a market town built in Cotswold stone, and its gardens often match it. Large gardens, mature trees, long hedges and old boundary trees are common here, and many of them have been left to grow for years. That is the sort of work we do well.",
+      "First Arb Tree Services is run by Nik Mawdsley, an arborist with 31 years' experience. First Arb has been trading since August 2020. We are based at Wood Lane Nursery, Wood Lane, Down Hatherley, Gloucester, and Cirencester is a regular part of our working area. Nik works alongside business partner Craig Pascoe and regular subbie Nathan Lewis.",
+      "We do the full range of tree work. Tree felling and removal, crown reduction, crown thinning and crown lifting, deadwooding, hedge trimming, planting, and site clearance. A large garden tree that is blocking light, dropping deadwood, or getting too close to the house can usually be brought back into shape with a good crown reduction, rather than taken down altogether. We will tell you honestly which it needs. Stump grinding can be arranged too, if you need the stump taken out as well.",
+      "Cirencester has its share of protected trees. If your tree has a Tree Preservation Order on it, or it stands in a conservation area, you need permission before work starts. We check the position for you and submit the application to the council, and we handle the paperwork as part of the job.",
+      "If a tree has come down in a storm, or a limb is hanging dangerously, call our mobile on 07821 908487. That number is answered 24 hours a day, seven days a week, for emergency work. We make it safe first, then talk through the longer-term fix.",
+      "Every job starts with a visit and a free, no-obligation quote in writing. We look at the tree, talk through your options, and price it properly. Our public liability insurance is sent with the quotation as standard. We are NPTC qualified, fully insured with public liability and professional indemnity cover, and a registered waste carrier, so everything we take away is disposed of properly.",
+      "We are used to working around stone walls, gravel drives and well-kept gardens. We work cleanly, we protect lawns and planting where we can, and we clear up properly. Timber and brash are taken away unless you want to keep the logs.",
+      "We work for domestic customers, schools and academy trusts, local councils, various property management companies and the NHS, as well as private householders. We are rated five stars on Google.",
+      "If you have a tree in Cirencester that needs attention, get in touch. Call 01452 904720 or email trees@firstarb.co.uk for a free, no-obligation quote."
+    ],
+    "faqs": [
+      {
+        "question": "Do you work on large garden trees in Cirencester?",
+        "answer": "Yes. Large, mature garden trees are a regular part of our work in Cirencester."
+      },
+      {
+        "question": "Can you reduce a tree instead of removing it?",
+        "answer": "Often, yes. A crown reduction can bring a tree back into shape and let more light in. We will tell you honestly if removal is the better option."
+      },
+      {
+        "question": "Do I need permission to cut a tree in Cirencester?",
+        "answer": "It depends. Some trees have a TPO or sit in a conservation area. We check and submit the application if one is needed."
+      },
+      {
+        "question": "How much does tree work cost in Cirencester?",
+        "answer": "It depends on the size of the tree, access and disposal. We visit and give a free written quote, with no obligation."
+      },
+      {
+        "question": "Do you deal with storm-damaged trees?",
+        "answer": "Yes. Call 07821 908487 any time, day or night, for emergency tree work."
+      }
+    ]
+  },
+  {
+    "slug": "tree-surgeon-cotswolds",
+    "key": "cotswolds",
+    "name": "the Cotswolds",
+    "title": "Tree Surgeon Cotswolds | First Arb Tree Services",
+    "description": "Tree surgeon across the Cotswolds for estate, farm and village trees, hedges and stumps. Free quotes. Call 01452 904720.",
+    "h1": "Tree Surgeon in the Cotswolds",
+    "image": "/assets/seo/chipper-roadside-winter.jpg",
+    "imageAlt": "First Arb chipper truck and chipper at work beside a country road in winter",
+    "paragraphs": [
+      "The Cotswolds is not one town. It is villages, estates, farms and rural lanes, spread across rolling hills. The trees match the landscape: old field oaks, estate woodland, parkland trees, farm trees and long boundary hedges. We work across all of it.",
+      "First Arb Tree Services is run by Nik Mawdsley, an arborist with 31 years' experience. First Arb has been trading since August 2020. We are based at Wood Lane Nursery, Wood Lane, Down Hatherley, Gloucester, and the Cotswolds is a regular part of our working area. Nik works alongside business partner Craig Pascoe and regular subbie Nathan Lewis.",
+      "Rural tree work is different from town work. Trees are often bigger, and they sit near farm buildings, stone walls, fences, tracks and neighbouring land. Some are fine and just need a crown lift or deadwood removed. Others are dying, leaning, or dropping limbs over a lane or a footpath, and they need taking down safely. We do tree felling and removal, crown reduction, crown thinning and crown lifting, deadwooding, hedge trimming, planting, and site clearance. Stump grinding can be arranged too, if you need the stump taken out as well.",
+      "We also work for estates and landowners who need a number of trees looked at in one visit. If you have a list of trees across a property, we can walk the site with you, talk through each one, and price the work in writing. Site clearance for building work or land management is part of that too.",
+      "If a tree has come down in a storm, or is blocking a lane or a drive, call our mobile on 07821 908487. That number is answered 24 hours a day, seven days a week, for emergency work. We make it safe first, then talk through the longer-term fix.",
+      "Some Cotswold trees are protected. If a tree has a Tree Preservation Order on it, or it stands in a conservation area, you need permission before work starts. We check the position for you and submit the application to the council, and we handle the paperwork as part of the job.",
+      "Every job starts with a visit and a free, no-obligation quote in writing. Our public liability insurance is sent with the quotation as standard. We are NPTC qualified, fully insured with public liability and professional indemnity cover, and a registered waste carrier, so everything we take away is disposed of properly.",
+      "We work for domestic customers, schools and academy trusts, local councils, various property management companies and the NHS, as well as private householders, estates and farms. We work cleanly and clear up properly. Timber and brash are taken away unless you want to keep the logs.",
+      "We are rated five stars on Google. If you have a tree in the Cotswolds that needs attention, get in touch. Call 01452 904720 or email trees@firstarb.co.uk for a free, no-obligation quote."
+    ],
+    "faqs": [
+      {
+        "question": "Do you cover the whole Cotswolds?",
+        "answer": "Yes. We work across Cotswold villages, estates, farms and rural lanes."
+      },
+      {
+        "question": "Can you look at several trees on one estate in a single visit?",
+        "answer": "Yes. We can walk the site with you, talk through each tree and price the work in writing."
+      },
+      {
+        "question": "Do I need permission to cut a tree in the Cotswolds?",
+        "answer": "It depends. Some trees have a TPO or sit in a conservation area. We check and submit the application if one is needed."
+      },
+      {
+        "question": "How much does tree work cost in the Cotswolds?",
+        "answer": "It depends on the size and number of trees, access and disposal. We visit and give a free written quote, with no obligation."
+      },
+      {
+        "question": "Do you deal with storm-damaged trees blocking a lane?",
+        "answer": "Yes. Call 07821 908487 any time, day or night, for emergency tree work."
+      }
+    ]
+  }
+]
+
+export const getLocation = (key) => locations.find((l) => l.key === key)

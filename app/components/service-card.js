@@ -11,7 +11,7 @@ export default function ServiceCard({ service }) {
         <div className="absolute inset-0 bg-gray-900/10 group-hover:bg-gray-900/20 transition-colors z-10"></div>
         <Image
           src={service.image}
-          alt={service.title}
+          alt={service.alt || service.title}
           fill
           className="object-cover group-hover:scale-105 transition-transform duration-500"
         />

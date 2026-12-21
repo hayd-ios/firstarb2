@@ -14,22 +14,24 @@ const geistMono = localFont({
   weight: "100 900",
 });
 
+// No canonical here on purpose: Next.js metadata merging would make every
+// page inherit it. Each route sets its own title, description and canonical.
 export const metadata = {
-  title: "Professional Tree Surgery Services in Cheltenham | First Arb",
-  description: "Professional tree surgery services in Cheltenham and surrounding areas. Covering all aspects of tree care.",
-  keywords: "tree surgery, arborist, tree removal, tree care, Cheltenham, tree services, tree maintenance, tree pruning, stump removal",
-  authors: [{ name: "First Arb Tree Services Cheltenham" }],
-  creator: "First Arb Tree Services Cheltenham",
-  publisher: "First Arb Tree Services Cheltenham",
   metadataBase: new URL("https://firstarb.co.uk"),
-  alternates: {
-    canonical: "/",
+  title: {
+    default: "Tree Surgeon Cheltenham & Gloucester | First Arb",
+    template: "%s | First Arb",
   },
+  description:
+    "Local tree surgeons in Cheltenham and Gloucester. Tree removal, crown work, hedges, deadwooding and emergency work. Free quotes — call 01452 904720.",
+  authors: [{ name: "First Arb Tree Services" }],
+  creator: "First Arb Tree Services",
+  publisher: "First Arb Tree Services",
   openGraph: {
-    title: "First Arb Tree Services Cheltenham",
-    description: "Professional tree surgery services in Cheltenham and surrounding areas. Covering all aspects of tree care.",
-    url: "https://firstarb.co.uk",
-    siteName: "First Arb Tree Services Cheltenham",
+    title: "Tree Surgeon Cheltenham & Gloucester | First Arb",
+    description:
+      "Local tree surgeons in Cheltenham and Gloucester. Tree removal, crown work, hedges, deadwooding and emergency work. Free quotes — call 01452 904720.",
+    siteName: "First Arb Tree Services",
     locale: "en_GB",
     type: "website",
     images: [
@@ -37,14 +39,15 @@ export const metadata = {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "First Arb Tree Services Cheltenham",
+        alt: "First Arb tree surgery work in Gloucestershire",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "First Arb Tree Services Cheltenham",
-    description: "Professional tree surgery services in Cheltenham and surrounding areas. Covering all aspects of tree care.",
+    title: "Tree Surgeon Cheltenham & Gloucester | First Arb",
+    description:
+      "Local tree surgeons in Cheltenham and Gloucester. Tree removal, crown work, hedges, deadwooding and emergency work. Free quotes — call 01452 904720.",
     images: ["/og-image.jpg"],
   },
   robots: {
@@ -60,12 +63,49 @@ export const metadata = {
   },
 };
 
+// LocalBusiness schema. Deliberately no aggregateRating (self-serving review
+// markup), no geo coordinates until taken from the actual Google Business
+// Profile pin, and no opening hours until one set of hours is settled.
+const localBusinessJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://firstarb.co.uk/#business",
+  name: "First Arb Tree Services",
+  url: "https://firstarb.co.uk",
+  image: "https://firstarb.co.uk/og-image.jpg",
+  telephone: "+441452904720",
+  email: "trees@firstarb.co.uk",
+  foundingDate: "2020-08",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Wood Lane, Down Hatherley",
+    addressLocality: "Gloucester",
+    postalCode: "GL2 9QB",
+    addressCountry: "GB",
+  },
+  areaServed: [
+    "Cheltenham",
+    "Gloucester",
+    "Tewkesbury",
+    "Stroud",
+    "Cirencester",
+    "Cotswolds",
+  ],
+  priceRange: "££",
+};
+
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en-GB">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(localBusinessJsonLd),
+          }}
+        />
         <Navbar />
         {children}
         <Footer />

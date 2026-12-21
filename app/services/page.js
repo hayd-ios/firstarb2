@@ -1,6 +1,23 @@
 import { services } from '@/app/data/services'
 import ServiceCard from '@/app/components/service-card'
 
+export const metadata = {
+  title: "Tree Surgery Services Cheltenham & Gloucester",
+  description:
+    "Tree removal, crown reduction and thinning, deadwooding, hedge trimming, emergency tree work and site clearance in Cheltenham, Gloucester and across Gloucestershire. Free quotes — 01452 904720.",
+  alternates: { canonical: "/services" },
+  openGraph: {
+    title: "Tree Surgery Services Cheltenham & Gloucester | First Arb",
+    description:
+      "Tree removal, crown reduction and thinning, deadwooding, hedge trimming, emergency tree work and site clearance in Cheltenham, Gloucester and across Gloucestershire. Free quotes — 01452 904720.",
+    url: "https://firstarb.co.uk/services",
+    siteName: "First Arb Tree Services",
+    locale: "en_GB",
+    type: "website",
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "First Arb tree surgery work in Gloucestershire" }],
+  },
+}
+
 export default function ServicesPage() {
   return (
     <main>
@@ -9,11 +26,13 @@ export default function ServicesPage() {
         <div className="max-w-[1600px] mx-auto px-8 py-24">
           <div className="max-w-3xl">
             <h1 className="text-4xl md:text-5xl font-normal text-gray-900 mb-6">
-              Our Services
+              Tree Surgery Services in Cheltenham &amp; Gloucester
             </h1>
             <p className="text-xl text-gray-600 leading-relaxed">
-              Comprehensive tree surgery services delivered by qualified professionals. 
-              Click through to learn more about each service.
+              NPTC qualified, fully insured with £5 million public liability cover, and a
+              registered waste carrier. Free TPO and conservation-area planning applications,
+              free no-obligation quotes, and clearing up is part of every job. Stump grinding
+              can be arranged. Click through to learn more about each service.
             </p>
           </div>
         </div>
