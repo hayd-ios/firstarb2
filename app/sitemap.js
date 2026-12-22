@@ -1,7 +1,7 @@
 import { locations } from './data/locations'
 import { blogPosts } from './data/blog'
 
-const BASE = 'https://firstarb.co.uk'
+const BASE = 'https://www.firstarb.co.uk'
 
 // Service ids from app/data/services.js
 const serviceIds = [

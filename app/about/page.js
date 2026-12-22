@@ -10,7 +10,7 @@ export const metadata = {
     title: "About First Arb Tree Services | First Arb",
     description:
       "First Arb has been trading since August 2020. Nik Mawdsley, an arborist with 31 years’ experience, runs the business with partner Craig Pascoe. Tree surgeons in Cheltenham and Gloucester.",
-    url: "https://firstarb.co.uk/about",
+    url: "https://www.firstarb.co.uk/about",
     siteName: "First Arb Tree Services",
     locale: "en_GB",
     type: "website",

@@ -9,7 +9,7 @@ export const metadata = {
     title: "Free Tree Surgery Quote | First Arb",
     description:
       "Ask First Arb for a free, no-obligation tree surgery quote in Cheltenham, Gloucester, Tewkesbury, Stroud, Cirencester or the Cotswolds. We come and look, then agree the price before any work starts.",
-    url: "https://firstarb.co.uk/quote",
+    url: "https://www.firstarb.co.uk/quote",
     siteName: "First Arb Tree Services",
     locale: "en_GB",
     type: "website",

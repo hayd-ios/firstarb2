@@ -22,7 +22,7 @@ export async function generateMetadata({ params }) {
     openGraph: {
       title: `${service.metaTitle} | First Arb`,
       description: service.metaDescription,
-      url: `https://firstarb.co.uk/services/${service.id}`,
+      url: `https://www.firstarb.co.uk/services/${service.id}`,
       siteName: 'First Arb Tree Services',
       locale: 'en_GB',
       type: 'website',
@@ -57,8 +57,8 @@ export default async function ServicePage({ params }) {
       '@type': 'Service',
       name: service.title,
       description: service.metaDescription,
-      url: `https://firstarb.co.uk/services/${service.id}`,
-      provider: { '@id': 'https://firstarb.co.uk/#business' },
+      url: `https://www.firstarb.co.uk/services/${service.id}`,
+      provider: { '@id': 'https://www.firstarb.co.uk/#business' },
       areaServed: ['Cheltenham', 'Gloucester', 'Tewkesbury', 'Stroud', 'Cirencester', 'Cotswolds'],
     },
     {
@@ -74,13 +74,13 @@ export default async function ServicePage({ params }) {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://firstarb.co.uk' },
-        { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://firstarb.co.uk/services' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.firstarb.co.uk' },
+        { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.firstarb.co.uk/services' },
         {
           '@type': 'ListItem',
           position: 3,
           name: service.title,
-          item: `https://firstarb.co.uk/services/${service.id}`,
+          item: `https://www.firstarb.co.uk/services/${service.id}`,
         },
       ],
     },
