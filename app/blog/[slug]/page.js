@@ -125,10 +125,10 @@ export default async function BlogPostPage({ params }) {
     '@type': 'Article',
     headline: post.title,
     description: post.description,
-    image: `https://firstarb.co.uk${post.image.src}`,
-    mainEntityOfPage: `https://firstarb.co.uk/blog/${post.slug}`,
-    author: { '@type': 'Organization', name: 'First Arb Tree Services', url: 'https://firstarb.co.uk' },
-    publisher: { '@type': 'Organization', name: 'First Arb Tree Services', url: 'https://firstarb.co.uk' },
+    image: `https://www.firstarb.co.uk${post.image.src}`,
+    mainEntityOfPage: `https://www.firstarb.co.uk/blog/${post.slug}`,
+    author: { '@type': 'Organization', name: 'First Arb Tree Services', url: 'https://www.firstarb.co.uk' },
+    publisher: { '@type': 'Organization', name: 'First Arb Tree Services', url: 'https://www.firstarb.co.uk' },
   }
 
   return (

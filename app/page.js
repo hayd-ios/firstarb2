@@ -15,7 +15,7 @@ export const metadata = {
     title: "Tree Surgeon Cheltenham & Gloucester | First Arb",
     description:
       "Local tree surgeons in Cheltenham and Gloucester. Tree removal, crown work, hedges, deadwooding and emergency work. Free quotes — call 01452 904720.",
-    url: "https://firstarb.co.uk",
+    url: "https://www.firstarb.co.uk",
     siteName: "First Arb Tree Services",
     locale: "en_GB",
     type: "website",

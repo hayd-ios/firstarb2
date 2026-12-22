@@ -9,7 +9,7 @@ export const metadata = {
     title: "Privacy Policy | First Arb",
     description:
       "How First Arb Tree Services handles the information you give us when you ask for a tree surgery quote or contact us.",
-    url: "https://firstarb.co.uk/privacy-policy",
+    url: "https://www.firstarb.co.uk/privacy-policy",
     siteName: "First Arb Tree Services",
     locale: "en_GB",
     type: "website",

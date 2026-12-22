@@ -20,7 +20,7 @@ export function locationMetadata(location) {
     openGraph: {
       title: location.title,
       description: location.description,
-      url: `https://firstarb.co.uk/${location.slug}`,
+      url: `https://www.firstarb.co.uk/${location.slug}`,
       siteName: 'First Arb Tree Services',
       locale: 'en_GB',
       type: 'website',

@@ -9,7 +9,7 @@ export const metadata = {
     title: "Tree Surgery Work in Gloucestershire | First Arb",
     description:
       "Real First Arb tree surgery work across Cheltenham, Gloucester and Gloucestershire — tree removal, crown work, hedges, emergency work and site clearance.",
-    url: "https://firstarb.co.uk/gallery",
+    url: "https://www.firstarb.co.uk/gallery",
     siteName: "First Arb Tree Services",
     locale: "en_GB",
     type: "website",

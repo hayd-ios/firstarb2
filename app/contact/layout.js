@@ -9,7 +9,7 @@ export const metadata = {
     title: "Contact First Arb Tree Services | First Arb",
     description:
       "Contact First Arb, tree surgeons in Cheltenham and Gloucester. Free, no-obligation quotes — call 01452 904720, 24/7 emergency mobile 07821 908487, or email trees@firstarb.co.uk.",
-    url: "https://firstarb.co.uk/contact",
+    url: "https://www.firstarb.co.uk/contact",
     siteName: "First Arb Tree Services",
     locale: "en_GB",
     type: "website",

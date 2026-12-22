@@ -9,7 +9,7 @@ export const metadata = {
     title: "Terms of Service | First Arb",
     description:
       "First Arb Tree Services terms for tree surgery work in Cheltenham, Gloucester and across Gloucestershire.",
-    url: "https://firstarb.co.uk/terms-of-service",
+    url: "https://www.firstarb.co.uk/terms-of-service",
     siteName: "First Arb Tree Services",
     locale: "en_GB",
     type: "website",

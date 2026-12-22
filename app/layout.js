@@ -17,7 +17,7 @@ const geistMono = localFont({
 // No canonical here on purpose: Next.js metadata merging would make every
 // page inherit it. Each route sets its own title, description and canonical.
 export const metadata = {
-  metadataBase: new URL("https://firstarb.co.uk"),
+  metadataBase: new URL("https://www.firstarb.co.uk"),
   title: {
     default: "Tree Surgeon Cheltenham & Gloucester | First Arb",
     template: "%s | First Arb",
@@ -69,10 +69,10 @@ export const metadata = {
 const localBusinessJsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://firstarb.co.uk/#business",
+  "@id": "https://www.firstarb.co.uk/#business",
   name: "First Arb Tree Services",
-  url: "https://firstarb.co.uk",
-  image: "https://firstarb.co.uk/og-image.jpg",
+  url: "https://www.firstarb.co.uk",
+  image: "https://www.firstarb.co.uk/og-image.jpg",
   telephone: "+441452904720",
   email: "trees@firstarb.co.uk",
   foundingDate: "2020-08",

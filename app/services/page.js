@@ -10,7 +10,7 @@ export const metadata = {
     title: "Tree Surgery Services Cheltenham & Gloucester | First Arb",
     description:
       "Tree removal, crown reduction and thinning, deadwooding, hedge trimming, emergency tree work and site clearance in Cheltenham, Gloucester and across Gloucestershire. Free quotes — 01452 904720.",
-    url: "https://firstarb.co.uk/services",
+    url: "https://www.firstarb.co.uk/services",
     siteName: "First Arb Tree Services",
     locale: "en_GB",
     type: "website",
