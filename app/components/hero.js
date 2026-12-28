@@ -9,7 +9,7 @@ const Hero = () => {
         <div className="relative w-full aspect-[4/3] sm:aspect-[21/9] rounded-2xl sm:rounded-3xl overflow-hidden bg-gray-900">
           <Image 
             src="/assets/hero.jpg" 
-            alt="First Arb tree surgery work in Gloucestershire" 
+            alt="First Arb climber on ropes high between tall bare trees, seen from below" 
             fill
             className="object-cover opacity-30"
             priority
