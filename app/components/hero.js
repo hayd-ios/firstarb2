@@ -28,20 +28,30 @@ const Hero = () => {
                   deadwooding and 24/7 emergency work across Gloucestershire — free,
                   no-obligation quotes.
                 </p>
-                <Link 
-                  href="/quote" 
-                  className="inline-flex items-center text-white border-b-2 border-green-400 hover:border-green-500 pb-1 transition-colors group w-fit"
-                >
-                  <span className="text-sm sm:text-base md:text-lg">Request a Quote</span>
-                  <svg 
-                    className="w-4 h-4 sm:w-5 sm:h-5 ml-2 group-hover:translate-x-1 transition-transform" 
-                    fill="none" 
-                    stroke="currentColor" 
-                    viewBox="0 0 24 24"
+                <div className="flex flex-wrap items-center gap-x-8 gap-y-4">
+                  <Link
+                    href="/quote"
+                    className="inline-flex items-center text-white border-b-2 border-green-400 hover:border-green-500 pb-1 transition-colors group w-fit"
                   >
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                  </svg>
-                </Link>
+                    <span className="text-sm sm:text-base md:text-lg">Request a Quote</span>
+                    <svg
+                      className="w-4 h-4 sm:w-5 sm:h-5 ml-2 group-hover:translate-x-1 transition-transform"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                  </Link>
+                  <a
+                    href="https://wa.me/447821908487?text=Hello%20First%20Arb%2C%20I%27d%20like%20a%20quote%20for%20some%20tree%20work.%20Here%27s%20a%20photo%20of%20the%20tree%3A"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center text-white border-b-2 border-green-400 hover:border-green-500 pb-1 transition-colors w-fit"
+                  >
+                    <span className="text-sm sm:text-base md:text-lg">Send a photo on WhatsApp</span>
+                  </a>
+                </div>
               </div>
             </div>
           </div>
