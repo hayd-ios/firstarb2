@@ -585,6 +585,10 @@ export const blogPosts = [
         "label": "Crown reduction, thinning & lifting"
       },
       {
+        "href": "/services/tree-surveys",
+        "label": "Tree surveys & reports"
+      },
+      {
         "href": "/tree-surgeon-cheltenham",
         "label": "Tree surgeon in Cheltenham"
       },
@@ -1318,6 +1322,10 @@ export const blogPosts = [
       {
         "href": "/services/crown-management",
         "label": "Crown reduction, thinning & lifting"
+      },
+      {
+        "href": "/services/tree-surveys",
+        "label": "Tree surveys & reports"
       },
       {
         "href": "/tree-surgeon-cheltenham",
