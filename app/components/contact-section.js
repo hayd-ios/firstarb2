@@ -79,7 +79,7 @@ const ContactSection = () => {
                     <h3 className="font-medium text-gray-900 mb-1">WhatsApp</h3>
                     <p className="text-gray-600">
                       <a
-                        href="https://wa.me/447821908487?text=Hello%20First%20Arb%2C%20I%27d%20like%20a%20quote%20for%20some%20tree%20work.%20Here%27s%20a%20photo%20of%20the%20tree%3A"
+                        href="https://wa.me/447825638314?text=Hello%20First%20Arb%2C%20I%27d%20like%20a%20quote%20for%20some%20tree%20work.%20Here%27s%20a%20photo%20of%20the%20tree%3A"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="hover:text-green-600 transition-colors"
