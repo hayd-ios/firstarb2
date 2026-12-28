@@ -69,6 +69,7 @@ const Footer = () => {
               <li><Link href="/services/stump-removal" className="text-gray-400 hover:text-white transition-colors">Stump Removal</Link></li>
               <li><Link href="/services/hedge-care" className="text-gray-400 hover:text-white transition-colors">Hedge &amp; Shrub Care</Link></li>
               <li><Link href="/services/site-clearance" className="text-gray-400 hover:text-white transition-colors">Site Clearance</Link></li>
+              <li><Link href="/services/tree-surveys" className="text-gray-400 hover:text-white transition-colors">Tree Surveys &amp; Reports</Link></li>
             </ul>
           </div>
 

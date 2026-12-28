@@ -11,6 +11,7 @@ const serviceIds = [
   'stump-removal',
   'emergency',
   'site-clearance',
+  'tree-surveys',
 ]
 
 export default function sitemap() {

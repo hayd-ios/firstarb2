@@ -307,5 +307,59 @@ export const services = [
         "answer": "Yes. We agree which trees stay before work starts, and we protect them while clearance goes on around them."
       }
     ]
+  },
+  {
+    "id": "tree-surveys",
+    "title": "Tree Surveys & Reports",
+    "heading": "Tree Surveys & Reports in Cheltenham & Gloucester",
+    "metaTitle": "Tree Surveys & Reports Cheltenham & Gloucester",
+    "metaDescription": "Tree surveys and written reports in Cheltenham, Gloucester and across Gloucestershire — for homebuyers, insurers and anyone worried about a tree. Call 01452 904720.",
+    "description": "A proper inspection of your trees by an experienced arborist, written up in a plain-English report you can keep, forward to a solicitor or insurer, or act on yourself.",
+    "image": "/assets/seo/google-03-climber-stone-house.jpg",
+    "alt": "First Arb climber high in a tall green tree in front of a stone house",
+    "features": [
+      "Written report in plain English",
+      "Condition and safety assessment",
+      "TPO and conservation-area status checked",
+      "Recommendations with priorities and timescales",
+      "For homebuyers, insurers and property managers"
+    ],
+    "fullDescription": "Sometimes you do not need a tree cut. You need to know what state it is in, whether it is safe, and what — if anything — needs doing. That is what a tree survey is: a proper inspection by an experienced arborist, written up in a report you can keep, forward to a solicitor or insurer, or act on yourself.",
+    "body": [
+      "Sometimes you do not need a tree cut. You need to know what state it is in, whether it is safe, and what — if anything — needs doing. That is what a tree survey is: a proper inspection by an experienced arborist, written up in a report you can keep, forward to a solicitor or insurer, or act on yourself.",
+      "First Arb carries out tree surveys and reports across Cheltenham, Gloucester, Tewkesbury, Stroud, Cirencester and the Cotswolds. The business is run by Nik Mawdsley, an arborist with 31 years' experience, together with business partner Craig Pascoe. First Arb has been trading since August 2020. We are NPTC Qualified and fully insured, with £5 million public liability cover, and we are on Cheltenham Borough Council's list of arborists.",
+      "People ask us for a survey for a few main reasons. They are buying or selling a house with a large tree near it, and a surveyor, solicitor or insurer has asked for a specialist report. They are worried about a tree — a branch has come down, the tree is leaning, or there is fungus growing at the base — and they want a straight answer about whether it is safe. Or they manage property, a school, a church or a parish, and need a dated record that the trees on their land have been properly looked at.",
+      "The inspection is done from the ground, tree by tree. We identify each tree, measure it, and assess its health and structure — deadwood, cavities, weak forks, root movement and anything else that matters. We also check whether the tree is protected by a Tree Preservation Order or stands in a conservation area, and we tell you plainly what that means.",
+      "The report sets out each tree, its condition, and what we recommend, with priorities and timescales, written in plain English. Where work is needed, it is specified properly — a crown reduction in metres, cut back to suitable growth points, in line with British Standard BS 3998 — so any tree surgeon can quote from it, and you are comparing like with like. If no work is needed, the report says so. We would rather tell you a tree is fine than invent work.",
+      "Surveys are priced per job, depending on how many trees there are and how much ground they cover — a fixed price agreed before we visit, with no obligation to go ahead. Call 01452 904720 for a price. Reports are usually with you within five working days. If the report recommends work and you would like us to do it, we will quote for it separately, free of charge.",
+      "One honest limit: this is an arborist's condition and safety survey, carried out from ground level. Planning applications involving trees need a survey to BS 5837 by an arboricultural consultant, which is a different document. If that is what you need, we will tell you straight away rather than sell you the wrong report.",
+      "If you need a tree survey or report, call 01452 904720 or email trees@firstarb.co.uk. Tell us the address, roughly how many trees there are, and what the report is for, and we will arrange a time to come and look."
+    ],
+    "faqs": [
+      {
+        "question": "How much does a tree survey cost?",
+        "answer": "It depends on how many trees there are and how much ground they cover. We agree a fixed price with you before we visit — call 01452 904720 for a price. There is no obligation to go ahead."
+      },
+      {
+        "question": "I am buying a house and my surveyor has mentioned a tree. Is this the report I need?",
+        "answer": "Usually, yes. Building surveyors are not tree specialists, so they flag trees near the property and recommend an arborist's report. Ours covers the tree's condition, its distance from the building, and any risk it presents — the points your solicitor, lender or insurer are asking about."
+      },
+      {
+        "question": "Is this a formal consultant's report for a planning application?",
+        "answer": "No. This is an arborist's condition and safety survey. Planning applications involving trees need a survey to BS 5837 by an arboricultural consultant, which is a different document. If that is what you need, we will tell you straight away rather than sell you the wrong report."
+      },
+      {
+        "question": "How long does it take?",
+        "answer": "The visit itself usually takes under an hour. The written report follows within five working days. If you are up against a completion date, tell us — we can usually turn it round faster."
+      },
+      {
+        "question": "Do you check if the tree is protected?",
+        "answer": "Yes. Every report states whether the tree has a Tree Preservation Order on it or stands in a conservation area. If it is protected and work is recommended, we can submit the planning application for you, free of charge, as with all our tree work."
+      },
+      {
+        "question": "Will you tell me work is needed just to get the job?",
+        "answer": "No. If the tree is sound, the report says it is sound — that is what you are paying for. If work is recommended and you want a price, we quote separately and you are free to use another firm."
+      }
+    ]
   }
 ]
