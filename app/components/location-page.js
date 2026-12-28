@@ -95,7 +95,7 @@ export default function LocationPage({ location }) {
                     Request a Quote
                   </Link>
                   <a
-                    href="https://wa.me/447821908487?text=Hello%20First%20Arb%2C%20I%27d%20like%20a%20quote%20for%20some%20tree%20work.%20Here%27s%20a%20photo%20of%20the%20tree%3A"
+                    href="https://wa.me/447825638314?text=Hello%20First%20Arb%2C%20I%27d%20like%20a%20quote%20for%20some%20tree%20work.%20Here%27s%20a%20photo%20of%20the%20tree%3A"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="block w-full mt-4 border border-green-600 text-green-700 text-center px-8 py-4 rounded-full hover:bg-green-50 transition-colors"
