@@ -18,6 +18,17 @@ const Footer = () => {
               since August 2020. NPTC qualified, £5 million public liability cover,
               registered waste carrier.
             </p>
+            <p className="text-gray-400 leading-relaxed">
+              Rated 5.0 stars on Google.{" "}
+              <a
+                href="https://g.page/r/CRxb75fUsv96EBM/review"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-green-400 hover:text-green-300 transition-colors"
+              >
+                Read our reviews — or leave us one
+              </a>
+            </p>
             <div className="flex space-x-4">
             <a 
               href="https://www.linkedin.com/in/nik-mawdsley-b54a64220" 
