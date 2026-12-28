@@ -756,6 +756,402 @@ export const blogPosts = [
         "label": "Tree surgeon in Gloucester"
       }
     ]
+  },
+  {
+    "slug": "how-much-does-it-cost-to-cut-a-hedge-in-gloucestershire",
+    "title": "How much does it cost to cut a hedge in Gloucestershire?",
+    "metaTitle": "How Much Does It Cost to Cut a Hedge in Gloucestershire? | First Arb Tree Services",
+    "description": "What does hedge cutting actually cost in Gloucestershire? Honest price ranges for trimming, reducing and taming overgrown hedges from First Arb — and what moves a quote up or down.",
+    "image": {
+      "src": "/assets/seo/hedge-trimming-tall-conifer.jpg",
+      "alt": "First Arb trimming a tall conifer hedge",
+      "width": 1200,
+      "height": 1600
+    },
+    "video": null,
+    "content": [
+      {
+        "type": "p",
+        "text": "\"How much to sort the hedge out?\" sounds like it should have a simple answer, and hedges do look straightforward — until you're standing next to one that's twelve feet tall, six feet thick and swallowing the neighbour's fence. The honest answer is that hedge prices are set by a handful of things, and once you know what they are, the ranges below will tell you roughly where yours sits."
+      },
+      {
+        "type": "h2",
+        "text": "The short answer"
+      },
+      {
+        "type": "p",
+        "text": "For a normal garden hedge — trimmed back into shape, clippings chipped and everything taken away — these are the ranges we typically quote:"
+      },
+      {
+        "type": "p",
+        "text": "Ordinary garden hedge (a straightforward trim, front or back garden): £100–£300 + VAT."
+      },
+      {
+        "type": "p",
+        "text": "Tall conifer hedge (Leylandii and similar, needing ladders or a platform to reach the top): more than that — usually £300–£600 + VAT, depending on height and length."
+      },
+      {
+        "type": "p",
+        "text": "Badly overgrown hedge (not cut for years, needing to be brought back into shape over one heavy cut or staged cuts): quoted individually — it depends entirely on how far it's gone."
+      },
+      {
+        "type": "p",
+        "text": "A hedge that's been kept on top of is quick work. A hedge that's been left for five years is a different job altogether, and that's what moves the price."
+      },
+      {
+        "type": "h2",
+        "text": "What actually sets the price"
+      },
+      {
+        "type": "p",
+        "text": "Length. The simplest factor of all. A ten-metre hedge and a forty-metre hedge are very different amounts of cutting, and very different amounts of clippings to chip and take away."
+      },
+      {
+        "type": "p",
+        "text": "Height. A hedge we can cut from the ground or a short ladder is quick. Once a hedge is much over head height, the top has to be worked from ladders, a tripod ladder or a platform, everything is slower, and tall conifer hedges often need a second pair of hands for safety. Height is the single biggest reason one hedge costs twice as much as its neighbour."
+      },
+      {
+        "type": "p",
+        "text": "Access. Can we get the chipper close, or does every armful of clippings have to be dragged the length of the garden? Is the hedge up a bank, behind a greenhouse, or tight against a fence on both sides? Awkward access adds time, and time is most of what you're paying for."
+      },
+      {
+        "type": "p",
+        "text": "Waste. Everything that comes off has to go somewhere. Chipping the clippings and removing them is included in the prices above. If you're happy to keep the woodchip for paths and borders, tell us — it can trim a bit off the quote."
+      },
+      {
+        "type": "p",
+        "text": "Condition. A hedge that's been trimmed regularly has a tight, even face that cuts quickly. One that's been left has thick, woody growth, bulges and bare patches, and bringing it back takes longer and sometimes has to be done in stages so the hedge doesn't end up bald on one side."
+      },
+      {
+        "type": "h2",
+        "text": "The Leylandii problem"
+      },
+      {
+        "type": "p",
+        "text": "Leylandii deserves its own paragraph because it causes more hedge arguments — and more surprise quotes — than everything else put together. It grows fast, up to a metre a year, which is why people plant it. The catch is that it only grows from the green outer growth. Cut back into the old brown wood and it will not regrow from there — that patch stays brown forever."
+      },
+      {
+        "type": "p",
+        "text": "That means an overgrown Leylandii hedge can be trimmed and tidied, but it usually can't be cut back hard to reclaim lost garden. If it's already too tall, the realistic options are a careful reduction of the top (which has to be cut to a live, green point), living with the height, or taking the hedge out and starting again. We'll tell you honestly which one you're looking at before you spend anything."
+      },
+      {
+        "type": "h2",
+        "text": "When should a hedge be cut?"
+      },
+      {
+        "type": "p",
+        "text": "Timing matters for two reasons. The first is the birds. It's an offence to damage or destroy a nest that's in use, and hedges are prime nesting spots. The main nesting season runs from March to August, so we check every hedge carefully before cutting during those months, and if there's an active nest in it, that section waits until the young have flown. It's one reason autumn and winter are the natural time for the big hedge jobs."
+      },
+      {
+        "type": "p",
+        "text": "The second reason is the hedge itself. Most hedges do best with their main cut in late summer or autumn, once the year's growth has finished and before the worst of the winter. Evergreen conifers like Leylandii are best cut in spring or early summer and again later in the year if they're growing fast — but never hard back in a cold snap if it can be helped."
+      },
+      {
+        "type": "h2",
+        "text": "How often does it need doing?"
+      },
+      {
+        "type": "p",
+        "text": "A formal hedge that you want looking sharp needs cutting two or three times a year. Most garden hedges are fine with once a year, as long as it's actually done every year — the cost creeps up when a one-year hedge becomes a three-year hedge. Fast-growing conifers sit somewhere in between: once a year keeps them respectable, twice keeps them tidy. If we cut your hedge, we'll tell you straight when it'll want doing again."
+      },
+      {
+        "type": "h2",
+        "text": "Get an exact price"
+      },
+      {
+        "type": "p",
+        "text": "The ranges above will tell you which ballpark you're in, but the only way to get a real figure is for someone to stand in the garden and look at the hedge — its length, its height, and what's behind it. First Arb has been trading since August 2020, we're based at Wood Lane Nursery, Down Hatherley (GL2 9QB), and we cover Cheltenham, Gloucester and the whole of Gloucestershire. Quotes are free, in writing, with no obligation — and our insurance details are sent with the quotation."
+      }
+    ],
+    "cta": "Call First Arb on 01452 904720 or email trees@firstarb.co.uk for a free quote. Tell us roughly how long the hedge is and how tall it's got, and we'll come and give you a proper price.",
+    "relatedLinks": [
+      {
+        "href": "/services/hedge-care",
+        "label": "Hedge & shrub care"
+      },
+      {
+        "href": "/tree-surgeon-cheltenham",
+        "label": "Tree surgeon in Cheltenham"
+      },
+      {
+        "href": "/tree-surgeon-gloucester",
+        "label": "Tree surgeon in Gloucester"
+      },
+      {
+        "href": "/tree-surgeon-stroud",
+        "label": "Tree surgeon in Stroud"
+      }
+    ]
+  },
+  {
+    "slug": "what-is-a-crown-reduction",
+    "title": "What is a crown reduction?",
+    "metaTitle": "What Is a Crown Reduction? | First Arb Tree Services",
+    "description": "What is a crown reduction, when is it the right job, and what should a proper specification look like? First Arb explains it in plain English — metres, never percentages, to BS 3998.",
+    "image": {
+      "src": "/assets/seo/google-13-aerial-climber-canopy.jpg",
+      "alt": "First Arb climber working in the canopy of a tree",
+      "width": 720,
+      "height": 960
+    },
+    "video": null,
+    "content": [
+      {
+        "type": "p",
+        "text": "Crown reduction is the job we're asked about most — usually by someone whose tree has got too big for the garden and who doesn't want to lose it. It's also the job that's described worst on quotes, which is how people end up paying for work that either does nothing or wrecks the tree. So here it is in plain English: what a crown reduction actually is, when it's the right job, and what a proper one should say on paper."
+      },
+      {
+        "type": "h2",
+        "text": "What it actually is"
+      },
+      {
+        "type": "p",
+        "text": "A crown reduction makes the whole crown of the tree smaller. The climber works through the crown shortening branches back to suitable growth points — a fork or a side branch big enough to take over as the new end of the branch. Done properly, the tree keeps its natural shape. It looks like the same tree, just smaller: less height, less spread, more light underneath it and less weight on the ends of the branches."
+      },
+      {
+        "type": "p",
+        "text": "What it is not is \"topping\" — hacking the ends off every branch at an arbitrary point and leaving a crown full of stubs. Stubs can't heal properly, they rot, and the tree responds by throwing out a thicket of fast, weakly attached regrowth that's more dangerous than what was there before. If a quote just says \"top the tree\" or \"lop it back\", that's the one to walk away from."
+      },
+      {
+        "type": "h2",
+        "text": "When it's the right job"
+      },
+      {
+        "type": "p",
+        "text": "A reduction is usually the answer when a tree is basically sound but has outgrown its space: it's shading the whole garden, looming over a roof or a conservatory, or the ends of long branches are carrying more weight than they should over a drive or a path. Reducing the crown takes the sail out of the tree in high winds, lets light back into the garden and can keep a good tree standing safely for years where the only other option would have been felling it."
+      },
+      {
+        "type": "p",
+        "text": "It isn't the answer for everything. If a tree is diseased, hollow or structurally unsound, a reduction won't fix what's wrong with it. And some trees simply shouldn't be reduced hard — a mature beech, for example, tolerates heavy reduction badly. Part of our job when we come out is to tell you if a reduction is genuinely going to work, or whether you'd be paying for a couple of years' delay before the tree has to come down anyway."
+      },
+      {
+        "type": "h2",
+        "text": "What a proper specification looks like"
+      },
+      {
+        "type": "p",
+        "text": "This is the part that matters most, and it's where most quotes go wrong. Work on trees is specified to the British Standard, BS 3998:2010, and a crown reduction under that standard is described in metres, and by the finished size of the crown — for example: \"Reduce the crown by up to 2 metres in height and 1.5 metres in spread, leaving a finished height of approximately 11 metres and a finished spread of approximately 8 metres, cutting back to suitable growth points.\""
+      },
+      {
+        "type": "photos",
+        "photos": [
+          {
+            "src": "/assets/seo/google-23-cherry-picker-round-tree.jpg",
+            "alt": "First Arb carrying out crown work from a cherry picker",
+            "width": 768,
+            "height": 578
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "What it should never say is a percentage. \"Reduce by 30%\" means nothing you can check: 30% of what — the height, the spread, the volume, the leaf area? Nobody can measure it afterwards, and two people will picture two completely different amounts of tree coming off. If a quote gives you a percentage, ask them to convert it into metres and a finished height and spread before you agree to anything. If they can't, that tells you something."
+      },
+      {
+        "type": "p",
+        "text": "A proper quote should also be in writing, itemised, and say what happens to everything that comes off the tree. Ours are, and our insurance details are sent with the quotation."
+      },
+      {
+        "type": "h2",
+        "text": "How long does it last?"
+      },
+      {
+        "type": "p",
+        "text": "A reduction doesn't stop a tree growing — nothing does. How long the result lasts depends on the species and how vigorous the tree is. A fast-growing tree like a willow or a poplar might need doing again in three years; a slower oak or beech might not need touching for five or more. As a rough guide, most garden trees buy you somewhere between three and five years of the size you wanted."
+      },
+      {
+        "type": "p",
+        "text": "One thing worth knowing: the harder a tree is cut, the harder it grows back. A sensible, moderate reduction produces moderate regrowth. A brutal one produces a crown full of long, whippy shoots within two seasons — which is another reason the moderate, properly specified job is better value than the cheap heavy one, even if the heavy one looks like \"more work\" on the day."
+      },
+      {
+        "type": "h2",
+        "text": "What does it cost?"
+      },
+      {
+        "type": "p",
+        "text": "A crown reduction on a normal garden tree typically costs £250–£600 + VAT. A large tree — over about 12 metres, or one overhanging a house, road or power lines — typically costs £600–£1,000+ + VAT. Crown lifting (raising the crown to give clearance underneath) and crown thinning (taking out a proportion of the smaller branches evenly through the crown, without changing its size or shape) and deadwooding are usually less again. Felling the same tree outright usually runs from £450 to £900 + VAT for a medium garden tree — so keeping it with a reduction is often the cheaper option as well as the nicer one."
+      },
+      {
+        "type": "h2",
+        "text": "Permission, if your tree is protected"
+      },
+      {
+        "type": "p",
+        "text": "If your tree has a Tree Preservation Order on it, or stands in a conservation area, permission or notice is needed before a reduction can go ahead — a badly done reduction on a protected tree can count as damaging it. We check before any work starts, and we don't charge for the paperwork: First Arb submits planning applications and conservation area notices for our customers free of charge. You just need to allow the time for the council to decide, which can be several weeks."
+      },
+      {
+        "type": "h2",
+        "text": "Get an exact price"
+      },
+      {
+        "type": "p",
+        "text": "The only way to know whether your tree needs a reduction — and how much can sensibly come off it — is for someone to stand in the garden and look at it. First Arb has been trading since August 2020, we're based at Wood Lane Nursery, Down Hatherley (GL2 9QB), and we cover Cheltenham, Gloucester and the whole of Gloucestershire. Quotes are free, in writing, with no obligation, and we'll always tell you honestly if a tree needs less work than you feared — or none at all."
+      }
+    ],
+    "cta": "Call First Arb on 01452 904720 or email trees@firstarb.co.uk for a free quote. Tell us roughly where the tree is and how big it is, and we'll come and give you a proper price.",
+    "relatedLinks": [
+      {
+        "href": "/services/crown-management",
+        "label": "Crown reduction, thinning & lifting"
+      },
+      {
+        "href": "/tree-surgeon-cheltenham",
+        "label": "Tree surgeon in Cheltenham"
+      },
+      {
+        "href": "/tree-surgeon-gloucester",
+        "label": "Tree surgeon in Gloucester"
+      }
+    ]
+  },
+  {
+    "slug": "how-much-does-it-cost-to-remove-a-tree-in-gloucester",
+    "title": "How much does it cost to remove a tree in Gloucester?",
+    "metaTitle": "How Much Does It Cost to Remove a Tree in Gloucester? | First Arb Tree Services",
+    "description": "What does tree removal actually cost in Gloucester? Honest price ranges for felling, crown reductions and hedge work from First Arb — a Gloucester firm based at Down Hatherley — and what moves a quote up or down.",
+    "image": {
+      "src": "/assets/seo/google-15-climber-tall-trunk-house.jpg",
+      "alt": "First Arb climber working on a tall tree trunk next to a house",
+      "width": 768,
+      "height": 1024
+    },
+    "video": null,
+    "content": [
+      {
+        "type": "p",
+        "text": "Gloucester is home turf for us — our yard is at Down Hatherley, just outside the city — so this is the version of the question we answer most often: \"How much to take a tree down?\" The honest answer is that it depends on the tree. But it doesn't depend randomly. The things that set the price are always the same few things, and we can give you realistic ranges for Gloucester before we ever set foot in your garden."
+      },
+      {
+        "type": "h2",
+        "text": "The short answer"
+      },
+      {
+        "type": "p",
+        "text": "For a straightforward removal — tree felled, cut up, and all the arisings taken away — these are the ranges we typically quote:"
+      },
+      {
+        "type": "p",
+        "text": "Small tree (up to about 6 metres — a young fruit tree, a small conifer): £250–£450 + VAT."
+      },
+      {
+        "type": "p",
+        "text": "Medium tree (roughly 6–12 metres — most mature garden trees): £450–£900 + VAT."
+      },
+      {
+        "type": "p",
+        "text": "Large or awkward tree (over 12 metres, or anything overhanging a house, road or power lines): £900–£2,000+ + VAT."
+      },
+      {
+        "type": "p",
+        "text": "To put a real job against those numbers: we recently felled a dead cypress of about 9–10 metres at ground level, with everything taken away, for £550 + VAT — square in the middle of the medium range, because although the tree was tall, the access was good and it could come straight down."
+      },
+      {
+        "type": "h2",
+        "text": "What actually sets the price"
+      },
+      {
+        "type": "p",
+        "text": "Size. Height matters, but so does the spread of the crown and the thickness of the trunk. A tall, thin conifer and a wide-spreading oak of the same height are very different amounts of work — and very different amounts of timber and brash to take away."
+      },
+      {
+        "type": "p",
+        "text": "How it has to come down. A tree in open ground can sometimes be felled in one piece, which is quick. A tree hemmed in by a house, a greenhouse, fences or a road has to come down by sectional dismantling — a climber in the tree, branches off from the bottom up, then the top, then the trunk in short sections, with heavy pieces lowered on ropes. That takes longer and needs a bigger team, and it's the single biggest reason one quote is double another. A lot of Gloucester gardens — the terraces in the city itself, the tighter plots in Kingsway and Tuffley — mean sectional dismantling is the norm rather than the exception."
+      },
+      {
+        "type": "photos",
+        "photos": [
+          {
+            "src": "/assets/seo/view-from-tree-over-houses.jpg",
+            "alt": "The view from a tree being dismantled, over the roofs of neighbouring houses",
+            "width": 1400,
+            "height": 1050
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Access. Can we get the chipper and the truck close? A tree at the end of a long garden with a narrow side gate means every log and branch is carried the length of the garden by hand. Good access genuinely brings the price down."
+      },
+      {
+        "type": "p",
+        "text": "What's underneath. Trees over roofs, conservatories, sheds, fences and planted borders all need more care, more rigging and more time. A tree over open lawn is a simpler job than the same tree over a glass roof."
+      },
+      {
+        "type": "p",
+        "text": "Waste. Everything that comes off the tree has to go somewhere. Chipping the brash and removing the timber is included in the prices above. If you're happy to keep the logs for firewood, or keep the woodchip for the garden, tell us — it can trim a bit off the quote."
+      },
+      {
+        "type": "h2",
+        "text": "The stump"
+      },
+      {
+        "type": "p",
+        "text": "Felling a tree leaves a stump at ground level. Some people are happy to leave it; others want the lawn back. Stump grinding can be arranged so the stump and the main roots are ground out below ground level — it's priced separately, depending on the size of the stump and access for the machine, and we'll quote for it alongside the tree work if you ask."
+      },
+      {
+        "type": "h2",
+        "text": "Not everything needs felling"
+      },
+      {
+        "type": "p",
+        "text": "Sometimes the tree doesn't have to come down at all. A crown reduction — shortening branches back to suitable growth points to reduce the height and spread, leaving the crown the same shape, just smaller — typically costs £250–£600 + VAT for a normal garden tree, and £600–£1,000+ + VAT for a large one. Done properly to BS 3998:2010, a reduction is specified in metres — how much comes off, and the finished height and spread it leaves — never as a percentage, so you know exactly what you're paying for. Crown lifting (raising the crown to give clearance underneath), crown thinning (taking out a proportion of the smaller branches evenly through the crown, without changing its size or shape) and deadwooding are usually less again. And hedge work — trimming or reducing a garden hedge — usually runs from £100–£300 + VAT, with tall conifer hedges and overgrown hedges that need bringing back into shape costing more."
+      },
+      {
+        "type": "p",
+        "text": "If a tree can be kept safely with pruning instead of felling, we'll tell you. It's cheaper for you, and we'd rather keep a good tree standing."
+      },
+      {
+        "type": "h2",
+        "text": "Permission can add time, not cost"
+      },
+      {
+        "type": "p",
+        "text": "Parts of Gloucester are conservation areas, and plenty of individual trees across the city have Tree Preservation Orders on them. If yours is one of them, permission or notice is needed from Gloucester City Council before work starts. The important thing on cost: we don't charge for the paperwork. First Arb submits planning applications and conservation area notices for our customers free of charge — you just need to allow the time for the council to decide, which can be several weeks. We check whether your tree is protected before any work starts, so there's no risk of finding out the hard way."
+      },
+      {
+        "type": "h2",
+        "text": "Where we work"
+      },
+      {
+        "type": "p",
+        "text": "We're based at Wood Lane Nursery, Down Hatherley (GL2 9QB), a few minutes from the city, and we work across Gloucester every week — Quedgeley, Kingsway, Tuffley, Abbeymead, Longlevens, Barnwood, Hucclecote, Brockworth, Churchdown and Hardwicke, and out into the villages beyond. Because we're local, we can usually get out to look at a tree quickly, and if a tree comes down in a storm, our emergency number — 07821 908487 — is answered 24 hours a day."
+      },
+      {
+        "type": "h2",
+        "text": "Why quotes vary so much"
+      },
+      {
+        "type": "p",
+        "text": "If you get three quotes for the same tree, they won't match — and the cheapest isn't always the bargain it looks. Check what's actually included: are the arisings being taken away, or left in a heap for you? Is the firm insured? Tree work done badly, or done by someone uninsured when something goes wrong, is the expensive kind of cheap. A proper quote should be in writing, itemised, and clear about what happens to everything that comes off the tree. Ours are free, in writing, and our insurance details are sent with the quotation."
+      },
+      {
+        "type": "h2",
+        "text": "Get an exact price"
+      },
+      {
+        "type": "p",
+        "text": "The ranges above will tell you which ballpark you're in — but the only way to get a real figure is for someone to stand in your garden and look at the tree. First Arb has been trading since August 2020, we're VAT registered and fully insured, and we cover Gloucester, Cheltenham and the whole of Gloucestershire. Quotes are free, with no obligation, and we'll always tell you honestly if a tree needs less work than you feared — or none at all."
+      }
+    ],
+    "cta": "Call First Arb on 01452 904720 or email trees@firstarb.co.uk for a free quote. Tell us roughly where the tree is and how big it is, and we'll come and give you a proper price.",
+    "relatedLinks": [
+      {
+        "href": "/tree-surgeon-gloucester",
+        "label": "Tree surgeon in Gloucester"
+      },
+      {
+        "href": "/services/tree-removal",
+        "label": "Tree removal & felling"
+      },
+      {
+        "href": "/services/crown-management",
+        "label": "Crown reduction, thinning & lifting"
+      },
+      {
+        "href": "/tree-surgeon-cheltenham",
+        "label": "Tree surgeon in Cheltenham"
+      }
+    ]
   }
 ]
 
