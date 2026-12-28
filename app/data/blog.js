@@ -1156,6 +1156,182 @@ export const blogPosts = [
         "label": "Tree surgeon in Cheltenham"
       }
     ]
+  },
+  {
+    "slug": "signs-a-tree-is-dangerous",
+    "title": "Signs a tree is dangerous — and what to do about it",
+    "metaTitle": "Signs a Tree Is Dangerous | First Arb Tree Services",
+    "description": "Worried a tree in your garden could fall? First Arb explains the warning signs to look for — from the roots up — and when to get it checked.",
+    "image": {
+      "src": "/assets/seo/google-28-hollow-felled-trunk.jpg",
+      "alt": "A split, hollow felled trunk — decay inside a tree that had to come down",
+      "width": 768,
+      "height": 576
+    },
+    "video": null,
+    "content": [
+      {
+        "type": "p",
+        "text": "Trees rarely fall without warning. More often the signs build up slowly — a crack that widens, a lean that creeps, dead branches in the crown — and they're easy to miss if you don't know what you're looking at. This is the walk-round we'd suggest, from the roots up. It needs no kit: stand back, look at the whole tree, then work your way up it."
+      },
+      {
+        "type": "p",
+        "text": "One thing first: a sign here doesn't automatically mean a tree has to come down. It means it's worth having looked at properly. Plenty of trees with a defect are managed safely for years. Some aren't. Telling the difference is the job."
+      },
+      {
+        "type": "h2",
+        "text": "Start at the base"
+      },
+      {
+        "type": "p",
+        "text": "Soil lifting, cracking or heaving on one side of the trunk, or a gap opening between trunk and soil. This can mean the root plate — the disc of roots that anchors the tree — is moving in the wind. Root plate movement is one of the clearest signs a tree may be starting to fail, and it's urgent, especially if it's new."
+      },
+      {
+        "type": "p",
+        "text": "Fungi growing at the base, on surface roots or in the ground around the tree. At the base, fungi matter more than anywhere else — see below."
+      },
+      {
+        "type": "photos",
+        "photos": [
+          {
+            "src": "/assets/seo/google-18-climber-leaning-trunk.jpg",
+            "alt": "A First Arb climber atop a tall leaning trunk in woodland, chainsaw raised",
+            "width": 768,
+            "height": 1024
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Look at the trunk"
+      },
+      {
+        "type": "p",
+        "text": "Cracks or splits, particularly a long vertical crack. One that opens and closes as the tree moves in the wind is a sign the stem is already partly failed."
+      },
+      {
+        "type": "p",
+        "text": "Cavities or holes. A hollow tree is not automatically dangerous — some stay stable for years — but a cavity means wood has been lost inside, and how much sound wood is left around it is what counts. The hero photo above shows why: that trunk split open to show decay right through the middle."
+      },
+      {
+        "type": "p",
+        "text": "Bark damaged, stripped or falling off in patches, showing the wood beneath, and swellings, bulges, dark staining or holes. Plane and eucalyptus shed bark naturally — one reason the species matters — but the rest, taken together, are a picture of a tree under stress."
+      },
+      {
+        "type": "p",
+        "text": "A tight fork where two stems of similar size grow from the same point — co-dominant stems. Where bark is trapped inside the fork (included bark) the stems haven't properly joined, the union is weaker, and it can split apart under load."
+      },
+      {
+        "type": "h2",
+        "text": "Fungi deserve a section of their own"
+      },
+      {
+        "type": "p",
+        "text": "Bracket fungi — the hard, shelf-like growths on a trunk or main branch — cause decay in the heartwood inside the tree. The bracket is only the fruiting body; the fungus itself is inside the wood, and by the time one appears there has usually already been extensive decay. That can lead to a branch breaking or, where the decay is in the roots or the base, to the whole tree falling."
+      },
+      {
+        "type": "p",
+        "text": "Three things worth knowing. Where it is matters as much as what it is: decay at the roots or base is particularly serious, because the whole tree can come over, while decay higher up more often means a branch failing. Knocking the bracket off does nothing — it doesn't remove the decay inside. And not every fungus means the same thing: which fungus, which tree, and where it appears all change what it means. That identification is part of a proper assessment, not something to guess at from a photo on the internet."
+      },
+      {
+        "type": "h2",
+        "text": "Then look up, into the crown"
+      },
+      {
+        "type": "p",
+        "text": "Large dead branches. Some deadwood in a mature tree is normal, and small dead twigs are not a worry. Large deadwood — thick, bare, brittle branches that have lost their bark — is different: dead wood snaps without the warning a live branch gives, and over a house, path, drive or neighbour's garden it wants dealing with. Removing it is called deadwooding."
+      },
+      {
+        "type": "p",
+        "text": "Broken or hanging branches caught up in the crown. These can drop at any time — treat them as a priority."
+      },
+      {
+        "type": "p",
+        "text": "A crown thinning, dying back from the tips, or dropping leaves early, with leaves smaller or discoloured for no obvious reason. A crown doing this is usually telling you something is wrong lower down, often at the roots."
+      },
+      {
+        "type": "h2",
+        "text": "A lean: it's the change that matters"
+      },
+      {
+        "type": "p",
+        "text": "Plenty of trees lean and are perfectly stable — they grew that way, towards the light, and their roots and trunk adapted over decades."
+      },
+      {
+        "type": "p",
+        "text": "What matters is a lean that is new, or getting worse: a tree that was upright last year and isn't now, or one that has shifted after a storm. With soil lifting on the opposite side, it means the root plate or stem has moved. Treat that as urgent — keep people away from the side it could fall towards, and get it looked at the same day if you can."
+      },
+      {
+        "type": "photos",
+        "photos": [
+          {
+            "src": "/assets/seo/google-39-fallen-trunk-valley.jpg",
+            "alt": "A fallen tree trunk leaning over a green valley",
+            "width": 768,
+            "height": 1365
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What to do if you spot something"
+      },
+      {
+        "type": "p",
+        "text": "If there's an immediate risk — a tree has shifted, a large branch is hanging, something is resting on a roof — keep everyone, including pets, away, and don't try to cut it yourself. A damaged tree is under tension in places you can't see; this is not a job for a ladder and a handsaw. If anyone is hurt, call 999 first. If a tree is dangerous now, call our emergency mobile on 07821 908487 — answered 24 hours a day, 7 days a week."
+      },
+      {
+        "type": "p",
+        "text": "If it isn't an emergency, take dated photographs from a safe distance. Photos a few months apart show whether a lean, crack or dieback is changing — and change is often the deciding factor."
+      },
+      {
+        "type": "p",
+        "text": "Then get the tree assessed. As the owner of the land a tree stands on, you have a duty of care towards people and property that could be harmed if it falls — in practice, looking at your trees regularly, acting on obvious signs, and having a large tree near a house, road or neighbour checked by a competent tree person from time to time. A look round once a year, and another after a bad storm, is a sensible habit."
+      },
+      {
+        "type": "p",
+        "text": "Protected trees: if yours has a Tree Preservation Order, or stands in a conservation area, permission or notice is normally needed before work — but urgent work to make a dangerous tree safe can still go ahead, with the council told in writing as soon as possible afterwards. We check before work starts, and we submit the applications and notices free of charge."
+      },
+      {
+        "type": "h2",
+        "text": "It doesn't always mean the tree comes down"
+      },
+      {
+        "type": "p",
+        "text": "An assessment has more than one possible answer. Sometimes it's deadwooding, or a crown reduction to take weight and sail out of a sound tree. Sometimes it's monitoring — photographs, a note of the date, and another look in a few months. And sometimes, where decay or movement has gone too far, the honest answer is that the tree needs to come down before the weather does it. We'll tell you which one it is, and why, and any pruning work we recommend is specified to BS 3998:2010 — in metres and finished sizes, never percentages."
+      },
+      {
+        "type": "p",
+        "text": "First Arb has been trading since August 2020, we're based at Down Hatherley (GL2 9QB), and we cover Cheltenham, Gloucester and the whole of Gloucestershire. Quotes are free, in writing, with no obligation."
+      }
+    ],
+    "cta": "Call First Arb on 01452 904720 or email trees@firstarb.co.uk for a free quote. Tell us what you've noticed — a crack, a bracket, a lean that wasn't there before — and we'll come and look.",
+    "relatedLinks": [
+      {
+        "href": "/services/emergency",
+        "label": "Emergency tree work"
+      },
+      {
+        "href": "/services/tree-removal",
+        "label": "Tree removal & felling"
+      },
+      {
+        "href": "/services/crown-management",
+        "label": "Crown reduction, thinning & lifting"
+      },
+      {
+        "href": "/tree-surgeon-cheltenham",
+        "label": "Tree surgeon in Cheltenham"
+      },
+      {
+        "href": "/tree-surgeon-gloucester",
+        "label": "Tree surgeon in Gloucester"
+      },
+      {
+        "href": "/tree-surgeon-stroud",
+        "label": "Tree surgeon in Stroud"
+      }
+    ]
   }
 ]
 
