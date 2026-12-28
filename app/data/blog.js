@@ -1332,6 +1332,159 @@ export const blogPosts = [
         "label": "Tree surgeon in Stroud"
       }
     ]
+  },
+  {
+    "slug": "ash-dieback",
+    "title": "Ash dieback — what to look for and what to do",
+    "metaTitle": "Ash Dieback: What to Look For and What to Do | First Arb Tree Services",
+    "description": "Ash dieback is now the commonest disease we see in Gloucestershire's ash trees. First Arb explains the signs, why a dying ash turns brittle and dangerous, and what to do about it.",
+    "image": {
+      "src": "/assets/seo/climber-high-in-bare-tree.jpg",
+      "alt": "First Arb climber roped high in a tall bare tree",
+      "width": 768,
+      "height": 960
+    },
+    "video": null,
+    "content": [
+      {
+        "type": "p",
+        "text": "If you have an ash tree in your garden, over your drive or along your boundary, ash dieback is the thing to know about. It is now the most common disease affecting ash in Gloucestershire, and it sits behind a lot of the calls we get about ash trees that don't look right. Here is what it is, what to look for, and what to do if you find it."
+      },
+      {
+        "type": "h2",
+        "text": "What ash dieback is"
+      },
+      {
+        "type": "p",
+        "text": "Ash dieback is a disease caused by a fungus, Hymenoscyphus fraxineus. It came into Britain from continental Europe — it was first confirmed here in 2012, and it was probably spreading on the wind before that. Its spores travel long distances, which is why it has moved through the country so fast: there is now hardly a part of Gloucestershire without it."
+      },
+      {
+        "type": "p",
+        "text": "That matters here because ash is one of our commonest trees. It fills the hedgerows, woods and roadsides of the Cotswolds and the Severn Vale, and there are mature ash in a great many Cheltenham and Gloucester gardens. There is no cure for an infected tree. A small proportion of ash seem able to tolerate the disease and live with it, but most infected trees decline — young trees sometimes within a couple of seasons, big mature trees more slowly, over years."
+      },
+      {
+        "type": "h2",
+        "text": "The signs to look for"
+      },
+      {
+        "type": "p",
+        "text": "In summer, look for leaves that wilt, turn black and die while the rest of the crown is still green, and for parts of the crown thinning or dying back from the tips. An ash that drops its leaves early, or never leafs up properly in the first place, is telling you something."
+      },
+      {
+        "type": "p",
+        "text": "On the bark, look for dark, diamond-shaped patches — lesions — where a side branch joins a stem or the trunk. The bark inside the diamond is dead, and the shoot beyond it dies back. On the ground underneath, you may find the blackened stalks of last year's fallen ash leaves: the fungus lives on those over winter, which is one reason the disease keeps coming back to the same tree."
+      },
+      {
+        "type": "p",
+        "text": "As the tree weakens it often pushes out clusters of new shoots from the trunk and main branches, below the dying crown. That is the tree trying to replace the crown it is losing. It is a sign of stress, not recovery."
+      },
+      {
+        "type": "h2",
+        "text": "Why a dying ash becomes dangerous"
+      },
+      {
+        "type": "p",
+        "text": "The problem isn't only that the tree is dying — it's what the wood does as it dies. Dead ash becomes brittle. Healthy ash is tough and flexible; ash killed by dieback loses that, so branches can snap and drop with little warning, and dead sections can fail while work is going on."
+      },
+      {
+        "type": "p",
+        "text": "On top of that, a weakened ash is often colonised by other fungi. Honey fungus at the roots and base is the one we see most: it rots the roots that hold the tree up. A tree can have a crown that still looks half alive while its base is being hollowed out — the same trap as any decayed tree, and the reason the base matters as much as the top."
+      },
+      {
+        "type": "p",
+        "text": "It also changes how the tree can be taken down. A sound ash can be climbed and dismantled in sections. A brittle one may not be safe to climb at all — a section can break under a climber's weight — so the job is done from a MEWP (a cherry picker), with a crane, or by felling the tree whole where there's room. Which is another reason not to leave it: the longer an ash declines, the more awkward and expensive it is to remove safely."
+      },
+      {
+        "type": "photos",
+        "photos": [
+          {
+            "src": "/assets/seo/google-23-cherry-picker-round-tree.jpg",
+            "alt": "A First Arb worker on a MEWP (cherry picker) working on a large tree",
+            "width": 768,
+            "height": 578
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A brittle ash often can't be climbed safely, so the work is done from a MEWP like this instead."
+      },
+      {
+        "type": "h2",
+        "text": "What can be done about it"
+      },
+      {
+        "type": "p",
+        "text": "It depends on how far the disease has got, and on what is underneath the tree."
+      },
+      {
+        "type": "p",
+        "text": "A tree with early signs, or one that seems to be tolerating the disease, is usually best left and monitored. Don't fell a healthy-looking ash just in case — some do live with the disease, and a sound ash is a valuable tree. Take dated photos once a year and compare them; decline you can see progressing is the trigger to act."
+      },
+      {
+        "type": "p",
+        "text": "A tree in mid-decline over a garden may only need its dead wood removed, or a crown reduction to take weight off — specified properly to BS 3998, in metres, never percentages — while it still has the strength to respond."
+      },
+      {
+        "type": "p",
+        "text": "A tree in advanced decline — most of the crown dead, lesions girdling the stems, fungus at the base — standing over a house, a road, a drive or a neighbour's garden, usually needs to come down. Our honest advice is to do it while the tree is still sound enough to dismantle safely, rather than waiting until it is brittle. If we think an ash can stay, we'll say so — we'd rather monitor a tree than fell one that didn't need it."
+      },
+      {
+        "type": "h2",
+        "text": "Permissions: ash trees can be protected too"
+      },
+      {
+        "type": "p",
+        "text": "Dieback doesn't remove a tree's legal protection. If your ash has a Tree Preservation Order on it, or stands in a conservation area, permission or notice is still normally needed before work — a dying tree still needs consent, supported by evidence of its condition, while a dead or immediately dangerous one follows the notice route instead. We check before any work starts, and we submit the applications and notices free of charge."
+      },
+      {
+        "type": "h2",
+        "text": "Questions we get asked"
+      },
+      {
+        "type": "p",
+        "text": "Can ash dieback be treated or cured? No. There is no treatment that cures an infected tree. What can be managed is the risk around it — monitoring it, taking dead wood out, and removing it before it becomes dangerous, if it comes to that."
+      },
+      {
+        "type": "p",
+        "text": "My ash looks fine. Should I have it taken down anyway? No. A healthy ash is worth keeping, and a minority of ash tolerate the disease. Keep an eye on it, and have it looked at if the signs above appear."
+      },
+      {
+        "type": "p",
+        "text": "Can I do the work myself? Taking dead branches out of a small tree is one thing. A declining ash of any size is not a DIY job: brittle wood behaves unpredictably under a saw, and a tree that can't safely be climbed needs the right kit. This is one to hand over."
+      },
+      {
+        "type": "p",
+        "text": "What should I plant instead? Not another ash. A mix of native species suits Gloucestershire gardens well — oak, beech, hornbeam, field maple, small-leaved lime — and we can supply and plant if you'd like a replacement in."
+      },
+      {
+        "type": "p",
+        "text": "First Arb has been trading since August 2020, we're based at Wood Lane Nursery, Down Hatherley (GL2 9QB), and we cover Cheltenham, Gloucester and the whole of Gloucestershire. Quotes are free, in writing, with no obligation."
+      }
+    ],
+    "cta": "Call First Arb on 01452 904720 or 07825 638314, or email trees@firstarb.co.uk. Tell us what you've noticed — blackened leaves, a thinning crown, dead branches dropping — and we'll come and look.",
+    "relatedLinks": [
+      {
+        "href": "/services/tree-removal",
+        "label": "Tree removal & felling"
+      },
+      {
+        "href": "/services/emergency",
+        "label": "Emergency tree work"
+      },
+      {
+        "href": "/services/crown-management",
+        "label": "Crown reduction, thinning & lifting"
+      },
+      {
+        "href": "/tree-surgeon-cheltenham",
+        "label": "Tree surgeon in Cheltenham"
+      },
+      {
+        "href": "/tree-surgeon-gloucester",
+        "label": "Tree surgeon in Gloucester"
+      }
+    ]
   }
 ]
 
