@@ -10,6 +10,7 @@ const serviceLinks = [
   { href: '/services/stump-removal', title: 'Stump Removal', description: 'Stump grinding can be arranged if you need the stump taken out too.' },
   { href: '/services/emergency', title: 'Emergency Tree Work', description: 'Storm-damaged or dangerous trees — call 07821 908487, 24/7.' },
   { href: '/services/site-clearance', title: 'Site Clearance', description: 'Vegetation and site clearance for building work or land management.' },
+  { href: '/services/tree-surveys', title: 'Tree Surveys & Reports', description: 'Tree condition and safety surveys, written up in a plain-English report.' },
 ]
 
 export function locationMetadata(location) {

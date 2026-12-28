@@ -75,7 +75,7 @@ const AboutPage = () => {
               <div className="absolute inset-0 bg-gray-900/10"></div>
               <Image
                 src="/assets/img1.jpg"
-                alt="First Arb tree surgery work in Gloucestershire"
+                alt="First Arb climber chainsawing the top of a trunk in sections, a cut log falling, in front of a modern building"
                 fill
                 className="object-cover"
               />
