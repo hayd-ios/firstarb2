@@ -2,6 +2,7 @@ import Hero from "./components/hero";
 import StatsSection from "./components/stats-section";
 import ServicesSection from "./components/services-section";
 import TrustSection from "./components/trust-section";
+import BlogSection from "./components/blog-section";
 import FAQSection from "./components/faq-section";
 import ContactSection from "./components/contact-section";
 
@@ -38,6 +39,7 @@ export default function Home() {
         <StatsSection />
         <ServicesSection />
         <TrustSection />
+        <BlogSection />
         <FAQSection />
         <ContactSection />
        </main>

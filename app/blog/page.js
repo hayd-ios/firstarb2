@@ -7,12 +7,12 @@ export const metadata = {
   // Absolute, so a title template in the root layout cannot double up the brand.
   title: { absolute: 'Tree Surgery Advice & Real Jobs | First Arb Tree Services' },
   description:
-    'Straight answers from First Arb, tree surgeons in Cheltenham and Gloucester: tree preservation orders and conservation areas, how a big tree comes down safely, and what to do when a storm brings a tree down.',
+    'Straight answers from First Arb, tree surgeons in Cheltenham and Gloucester: what tree removal and hedge cutting cost, what a crown reduction is, tree preservation orders and conservation areas, and what to do when a storm brings a tree down.',
   alternates: { canonical: '/blog' },
   openGraph: {
     title: 'Tree Surgery Advice & Real Jobs | First Arb Tree Services',
     description:
-      'Straight answers from First Arb, tree surgeons in Cheltenham and Gloucester — permissions, sectional dismantling, and storm damage, with photos from real jobs.',
+      'Straight answers from First Arb, tree surgeons in Cheltenham and Gloucester — costs, crown reductions, permissions, sectional dismantling, and storm damage, with photos from real jobs.',
     url: '/blog',
     type: 'website',
     images: [{ url: blogPosts[0].image.src, alt: blogPosts[0].image.alt }],

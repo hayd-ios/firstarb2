@@ -591,6 +591,10 @@ export const blogPosts = [
       {
         "href": "/tree-surgeon-gloucester",
         "label": "Tree surgeon in Gloucester"
+      },
+      {
+        "href": "/tree-surgeon-stroud",
+        "label": "Tree surgeon in Stroud"
       }
     ]
   },

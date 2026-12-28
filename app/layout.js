@@ -78,7 +78,7 @@ const localBusinessJsonLd = {
   foundingDate: "2020-08",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Wood Lane, Down Hatherley",
+    streetAddress: "Wood Lane Nursery, Wood Lane, Down Hatherley",
     addressLocality: "Gloucester",
     postalCode: "GL2 9QB",
     addressCountry: "GB",
