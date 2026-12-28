@@ -6,24 +6,29 @@ export const locations = [
     "key": "cheltenham",
     "name": "Cheltenham",
     "title": "Tree Surgeon Cheltenham | First Arb Tree Services",
-    "description": "Tree surgeon in Cheltenham for felling, crown work and hedges. Free quotes, TPO and conservation-area help. Call 01452 904720.",
+    "description": "Tree surgeon in Cheltenham for felling, crown work, hedges and emergency call-outs. Free quotes, and free TPO and conservation-area applications. Rated 5 stars on Google. Call 01452 904720.",
     "h1": "Tree Surgeon in Cheltenham",
     "image": "/assets/seo/climber-high-in-bare-tree.jpg",
     "imageAlt": "First Arb climber roped high in a tall bare tree",
     "paragraphs": [
-      "Cheltenham is a regency town full of mature garden trees. Big beeches, limes, oaks and conifers sit behind high walls and in small front gardens. Many of them are covered by Tree Preservation Orders, or they stand in conservation areas. That is normal here, and it is work we do every week.",
-      "First Arb Tree Services is run by Nik Mawdsley, an arborist with 31 years' experience. First Arb has been trading since August 2020. We are based at Wood Lane Nursery, Wood Lane, Down Hatherley, Gloucester, and Cheltenham is one of our main working areas. We also work for Cheltenham Borough Council and at Cheltenham General Hospital, alongside domestic customers across the town.",
+      "Cheltenham is a regency town full of mature garden trees. Big beeches, limes, oaks and conifers sit behind high walls and in small front gardens, from the big houses of Charlton Kings and Leckhampton to the streets of Pittville and Montpellier. Many of them are covered by Tree Preservation Orders, or they stand in conservation areas. That is normal here, and it is work we do every week.",
+      "First Arb Tree Services is run by Nik Mawdsley, an arborist with 31 years' experience. First Arb has been trading since August 2020. We are based at Wood Lane Nursery, Wood Lane, Down Hatherley, Gloucester, and Cheltenham is one of our main working areas. We are on Cheltenham Borough Council's list of arborists it uses, and we work for the council and at Cheltenham General Hospital, as well as for schools, parish councils and various property management companies, alongside domestic customers across the town. We are VAT registered.",
       "We do the full range of tree work. That means tree felling and removal, crown reduction, crown thinning and crown lifting, deadwooding, hedge trimming, planting, and site clearance. If a tree has come down in a storm, call our mobile on 07821 908487. That number is answered 24 hours a day, seven days a week, for emergency work. Stump grinding can be arranged too, if you need the stump taken out as well.",
-      "Planning paperwork is often the part people worry about most. If your tree has a TPO on it, or it stands in a conservation area, you cannot just cut it. We handle the paperwork for you — the application if it has a TPO, or the six weeks' notice if it is in a conservation area — and submit it to the council. We know the process, and we know what the council expects to see.",
+      "Planning paperwork is often the part people worry about most. If your tree has a TPO on it, or it stands in a conservation area, you cannot just cut it. We handle the paperwork for you — the application if it has a TPO, or the six weeks' notice if it is in a conservation area — and submit it to the council, free of charge. We know the process, and we know what the council expects to see.",
       "Every job starts the same way. We come out, look at the tree, talk through what you want, and give you a free, no-obligation quote in writing. Our public liability insurance is sent with the quotation as standard. We are NPTC qualified, fully insured with public liability and professional indemnity cover, and a registered waste carrier, so everything we take away is disposed of properly.",
       "Cheltenham gardens are often tight for access, with narrow side passages and neighbours close by. We are used to that. We work cleanly, we clear up properly, and we leave the garden as we found it. If a tree needs a climber rather than a MEWP (mobile elevating work platform — a cherry picker), we have that covered too.",
-      "We are rated five stars on Google. That matters to us, because most of our work in Cheltenham comes from people who have used us before, or from a neighbour who saw us working down the road.",
+      "We work right across Cheltenham — Charlton Kings, Leckhampton, Pittville, Prestbury, Montpellier, Lansdown, The Park, Battledown, Hatherley, Benhall, Warden Hill and Copt Elm, and everywhere in between. Recent Cheltenham work includes felling a dead 10-metre cypress for Cheltenham Borough Council, TPO and conservation-area applications for householders on Keynshambury Road, and years of tree and hedge work at houses on Charlton Park Gate.",
+      "We are rated five stars on Google — 5.0 from 26 reviews. That matters to us, because most of our work in Cheltenham comes from people who have used us before, or from a neighbour who saw us working down the road.",
       "If you have a tree that is getting too big, blocking light, dropping deadwood, or causing worry in high winds, get in touch. Call 01452 904720 or email trees@firstarb.co.uk for a free, no-obligation quote."
     ],
     "faqs": [
       {
         "question": "Do I need permission to cut a tree in Cheltenham?",
-        "answer": "Often, yes. Many Cheltenham trees have a TPO or sit in a conservation area. We check this for you and submit the application if one is needed."
+        "answer": "Often, yes. Many Cheltenham trees have a TPO or sit in a conservation area. We check this for you and submit the application if one is needed — free of charge."
+      },
+      {
+        "question": "Do you work in conservation areas?",
+        "answer": "Yes. A large part of Cheltenham is conservation area, including Montpellier, Pittville, Lansdown, The Park and Charlton Kings. We work in them every week. For most trees we submit the six weeks' notice to Cheltenham Borough Council for you, free of charge, and start once the council confirms."
       },
       {
         "question": "How much does tree removal cost in Cheltenham?",
@@ -40,6 +45,38 @@ export const locations = [
       {
         "question": "Are you insured?",
         "answer": "Yes. We are fully insured with public liability and professional indemnity cover, and we send our insurance with the quotation."
+      }
+    ],
+    "localImages": [
+      {
+        "src": "/assets/seo/google-03-climber-stone-house.jpg",
+        "alt": "First Arb climber carrying out crown work on a tall tree beside a stone house",
+        "caption": "Crown work in a back garden, logs stacked for the customer"
+      },
+      {
+        "src": "/assets/seo/google-27-forst-chipper-stately-house.jpg",
+        "alt": "First Arb Först chipper at work in the grounds of a large house",
+        "caption": "Chipping brash in the grounds of a large house"
+      },
+      {
+        "src": "/assets/seo/felling-large-trunk-garden.jpg",
+        "alt": "First Arb taking down a large decayed trunk in a garden",
+        "caption": "Taking down a large decayed trunk in a garden"
+      }
+    ],
+    "reviewsIntro": "Rated 5.0 stars on Google, from 26 reviews. Here is what a few Cheltenham-area customers say:",
+    "reviews": [
+      {
+        "name": "David Holland",
+        "text": "Brilliant blokes who are really knowledgeable, extremely friendly and helpful. Very good value and fast responding. Well worth a call."
+      },
+      {
+        "name": "Isabelle Kent",
+        "text": "Can't recommend these guys enough! Nik and his team are knowledgeable, prompt, very tidy and affordable. Brilliant service every time."
+      },
+      {
+        "name": "Frances Hackett",
+        "text": "A fantastic job First Arb! Nik and Craig are extremely knowledgeable, confident and professional, they left the site immaculate and the finished result was beyond our expectations. Highly recommend - the whole team are absolutely brilliant!"
       }
     ]
   },

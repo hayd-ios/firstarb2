@@ -101,6 +101,27 @@ export default function LocationPage({ location }) {
         </div>
       </div>
 
+      {/* Local Work Gallery (only where a location provides localImages) */}
+      {location.localImages && location.localImages.length > 0 && (
+        <div className="bg-white">
+          <div className="max-w-[1600px] mx-auto px-8 pb-24">
+            <h2 className="text-3xl font-normal text-gray-900 mb-12">
+              Recent tree work in {location.name}
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              {location.localImages.map((img) => (
+                <figure key={img.src}>
+                  <div className="relative aspect-[4/3] rounded-3xl overflow-hidden mb-4">
+                    <Image src={img.src} alt={img.alt} fill className="object-cover" />
+                  </div>
+                  <figcaption className="text-gray-600">{img.caption}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
+        </div>
+      )}
+
       {/* Services Section */}
       <div className="bg-gray-50">
         <div className="max-w-[1600px] mx-auto px-8 py-24">
@@ -141,6 +162,39 @@ export default function LocationPage({ location }) {
           </div>
         </div>
       </div>
+
+      {/* Customer Reviews (only where a location provides reviews) */}
+      {location.reviews && location.reviews.length > 0 && (
+        <div className="bg-gray-50">
+          <div className="max-w-[1600px] mx-auto px-8 py-24">
+            <div className="max-w-3xl mb-12">
+              <h2 className="text-3xl font-normal text-gray-900 mb-6">
+                What {location.name} customers say
+              </h2>
+              {location.reviewsIntro && (
+                <p className="text-lg text-gray-600">{location.reviewsIntro}</p>
+              )}
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+              {location.reviews.map((review) => (
+                <figure key={review.name} className="bg-white rounded-3xl p-8">
+                  <div className="text-amber-500 text-lg mb-4" aria-label="5 stars">★★★★★</div>
+                  <blockquote className="text-gray-600 leading-relaxed mb-4">
+                    “{review.text}”
+                  </blockquote>
+                  <figcaption className="font-medium text-gray-900">{review.name}</figcaption>
+                </figure>
+              ))}
+            </div>
+            <a
+              href="https://g.page/r/CRxb75fUsv96EBM/review"
+              className="text-green-600 hover:text-green-700 font-medium"
+            >
+              Read our Google reviews
+            </a>
+          </div>
+        </div>
+      )}
 
       {/* Other Areas + CTA Section */}
       <div className="bg-gray-50">
