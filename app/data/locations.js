@@ -32,7 +32,11 @@ export const locations = [
       },
       {
         "question": "How much does tree removal cost in Cheltenham?",
-        "answer": "It depends on the size of the tree, access and what needs taking away. We visit, look at the job and give a free written quote. There is no charge for the visit."
+        "answer": "It depends on the size of the tree, access and what needs taking away. We visit, look at the job and give a free written quote. There is no charge for the visit.",
+        "link": {
+          "href": "/blog/how-much-does-it-cost-to-remove-a-tree-in-cheltenham",
+          "text": "Read our guide: How much does it cost to remove a tree in Cheltenham?"
+        }
       },
       {
         "question": "Do you clear up after the job?",

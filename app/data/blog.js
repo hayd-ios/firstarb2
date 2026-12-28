@@ -593,6 +593,169 @@ export const blogPosts = [
         "label": "Tree surgeon in Gloucester"
       }
     ]
+  },
+  {
+    "slug": "how-much-does-it-cost-to-remove-a-tree-in-cheltenham",
+    "title": "How much does it cost to remove a tree in Cheltenham?",
+    "metaTitle": "How Much Does It Cost to Remove a Tree in Cheltenham? | First Arb Tree Services",
+    "description": "What does tree removal actually cost in Cheltenham? Honest price ranges for felling, crown reductions and hedge work from First Arb — and the factors that move a quote up or down.",
+    "image": {
+      "src": "/assets/seo/section-felling-tall-tree.jpg",
+      "alt": "First Arb climber sectional dismantling a tall tree, with a cut section falling",
+      "width": 1200,
+      "height": 1200
+    },
+    "video": null,
+    "content": [
+      {
+        "type": "p",
+        "text": "\"How much to take a tree down?\" is usually the first question we're asked — and the honest answer is that it depends on the tree. But it doesn't depend randomly. Once you've seen a few thousand trees, the things that set the price are always the same few things, and we can give you realistic ranges for Cheltenham before we ever set foot in your garden."
+      },
+      {
+        "type": "h2",
+        "text": "The short answer"
+      },
+      {
+        "type": "p",
+        "text": "For a straightforward removal — tree felled, cut up, and all the arisings taken away — these are the ranges we typically quote:"
+      },
+      {
+        "type": "p",
+        "text": "Small tree (up to about 6 metres — a young fruit tree, a small conifer): £250–£450 + VAT."
+      },
+      {
+        "type": "p",
+        "text": "Medium tree (roughly 6–12 metres — most mature garden trees): £450–£900 + VAT."
+      },
+      {
+        "type": "p",
+        "text": "Large or awkward tree (over 12 metres, or anything overhanging a house, road or power lines): £900–£2,000+ + VAT."
+      },
+      {
+        "type": "p",
+        "text": "To put a real job against those numbers: a dead cypress of about 9–10 metres, felled at ground level with everything taken away, recently cost £550 + VAT — square in the middle of the medium range, because although the tree was tall, the access was good and it could come straight down."
+      },
+      {
+        "type": "h2",
+        "text": "What actually sets the price"
+      },
+      {
+        "type": "p",
+        "text": "Size. Height matters, but so does the spread of the crown and the thickness of the trunk. A tall, thin conifer and a wide-spreading oak of the same height are very different amounts of work — and very different amounts of timber and brash to take away."
+      },
+      {
+        "type": "p",
+        "text": "How it has to come down. A tree in open ground can sometimes be felled in one piece, which is quick. A tree hemmed in by a house, a greenhouse, fences or a road has to come down by sectional dismantling — a climber in the tree, branches off from the bottom up, then the top, then the trunk in short sections, with heavy pieces lowered on ropes. That takes longer and needs a bigger team, and it's the single biggest reason one quote is double another."
+      },
+      {
+        "type": "photos",
+        "photos": [
+          {
+            "src": "/assets/seo/felling-large-trunk-garden.jpg",
+            "alt": "A First Arb climber taking down a large tree trunk in a garden, cut sections on the lawn",
+            "width": 1050,
+            "height": 1400
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Access. Can we get the chipper and the truck close? A tree at the end of a long garden with a narrow side gate means every log and branch is carried the length of the garden by hand. Good access genuinely brings the price down."
+      },
+      {
+        "type": "p",
+        "text": "What's underneath. Trees over roofs, conservatories, sheds, fences and planted borders all need more care, more rigging and more time. A tree over open lawn is a simpler job than the same tree over a glass roof."
+      },
+      {
+        "type": "p",
+        "text": "Waste. Everything that comes off the tree has to go somewhere. Chipping the brash and removing the timber is included in the prices above. If you're happy to keep the logs for firewood, or keep the woodchip for the garden, tell us — it can trim a bit off the quote."
+      },
+      {
+        "type": "photos",
+        "photos": [
+          {
+            "src": "/assets/seo/google-12-truck-felled-trunk.jpg",
+            "alt": "A truck carrying a large felled trunk, with an orange chipper and a white van alongside",
+            "width": 768,
+            "height": 576
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "The stump"
+      },
+      {
+        "type": "p",
+        "text": "Felling a tree leaves a stump at ground level. Some people are happy to leave it; others want the lawn back. Stump grinding can be arranged so the stump and the main roots are ground out below ground level — it's priced separately, depending on the size of the stump and access for the machine, and we'll quote for it alongside the tree work if you ask."
+      },
+      {
+        "type": "photos",
+        "photos": [
+          {
+            "src": "/assets/seo/google-07-cut-stump.jpg",
+            "alt": "A cut tree stump at ground level after felling",
+            "width": 768,
+            "height": 1024
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Not everything needs felling"
+      },
+      {
+        "type": "p",
+        "text": "Sometimes the tree doesn't have to come down at all. A crown reduction — shortening branches back to suitable growth points to reduce the height and spread, leaving the crown the same shape, just smaller — typically costs £250–£600 + VAT for a normal garden tree, and £600–£1,000+ + VAT for a large one. Done properly to BS 3998:2010, a reduction is specified in metres — how much comes off, and the finished height and spread it leaves — never as a percentage, so you know exactly what you're paying for. Crown lifting (raising the crown to give clearance underneath), crown thinning (taking out a proportion of the smaller branches evenly through the crown, without changing its size or shape) and deadwooding are usually less again. And hedge work — trimming or reducing a garden hedge — usually runs from £100–£300 + VAT, with tall conifer hedges and overgrown hedges that need bringing back into shape costing more."
+      },
+      {
+        "type": "p",
+        "text": "If a tree can be kept safely with pruning instead of felling, we'll tell you. It's cheaper for you, and we'd rather keep a good tree standing."
+      },
+      {
+        "type": "h2",
+        "text": "Permission can add time, not cost"
+      },
+      {
+        "type": "p",
+        "text": "If your tree has a Tree Preservation Order on it, or stands in one of Cheltenham's conservation areas, permission or notice is needed before work starts — our first blog post explains how that works. The important thing on cost: we don't charge for the paperwork. First Arb submits planning applications and conservation area notices for our customers free of charge — you just need to allow the time for the council to decide, which can be several weeks."
+      },
+      {
+        "type": "h2",
+        "text": "Why quotes vary so much"
+      },
+      {
+        "type": "p",
+        "text": "If you get three quotes for the same tree, they won't match — and the cheapest isn't always the bargain it looks. Check what's actually included: are the arisings being taken away, or left in a heap for you? Is the firm insured? Tree work done badly, or done by someone uninsured when something goes wrong, is the expensive kind of cheap. A proper quote should be in writing, itemised, and clear about what happens to everything that comes off the tree."
+      },
+      {
+        "type": "h2",
+        "text": "Get an exact price"
+      },
+      {
+        "type": "p",
+        "text": "The ranges above will tell you which ballpark you're in — but the only way to get a real figure is for someone to stand in your garden and look at the tree. First Arb has been trading since August 2020, we're based at Down Hatherley (GL2 9QB), and we cover Cheltenham and the whole of Gloucestershire. Quotes are free, with no obligation, and we'll always tell you honestly if a tree needs less work than you feared — or none at all."
+      }
+    ],
+    "cta": "Call First Arb on 01452 904720 or email trees@firstarb.co.uk for a free quote. Tell us roughly where the tree is and how big it is, and we'll come and give you a proper price.",
+    "relatedLinks": [
+      {
+        "href": "/tree-surgeon-cheltenham",
+        "label": "Tree surgeon in Cheltenham"
+      },
+      {
+        "href": "/services/tree-removal",
+        "label": "Tree removal & felling"
+      },
+      {
+        "href": "/services/crown-management",
+        "label": "Crown reduction, thinning & lifting"
+      },
+      {
+        "href": "/tree-surgeon-gloucester",
+        "label": "Tree surgeon in Gloucester"
+      }
+    ]
   }
 ]
 

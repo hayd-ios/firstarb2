@@ -156,6 +156,13 @@ export default function LocationPage({ location }) {
                 <div key={faq.question}>
                   <h3 className="text-xl font-medium text-gray-900 mb-2">{faq.question}</h3>
                   <p className="text-gray-600 leading-relaxed">{faq.answer}</p>
+                  {faq.link && (
+                    <p className="mt-2">
+                      <Link href={faq.link.href} className="text-green-600 hover:text-green-700 font-medium">
+                        {faq.link.text}
+                      </Link>
+                    </p>
+                  )}
                 </div>
               ))}
             </div>
