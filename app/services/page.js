@@ -1,5 +1,15 @@
+import Link from 'next/link'
 import { services } from '@/app/data/services'
 import ServiceCard from '@/app/components/service-card'
+
+const areas = [
+  ['Cheltenham', '/tree-surgeon-cheltenham'],
+  ['Gloucester', '/tree-surgeon-gloucester'],
+  ['Tewkesbury', '/tree-surgeon-tewkesbury'],
+  ['Stroud', '/tree-surgeon-stroud'],
+  ['Cirencester', '/tree-surgeon-cirencester'],
+  ['the Cotswolds', '/tree-surgeon-cotswolds'],
+]
 
 export const metadata = {
   title: "Tree Surgery Services Cheltenham & Gloucester",
@@ -45,6 +55,25 @@ export default function ServicesPage() {
             {services.map((service) => (
               <ServiceCard key={service.id} service={service} />
             ))}
+          </div>
+        </div>
+      </div>
+
+      {/* Areas We Cover */}
+      <div className="bg-gray-50">
+        <div className="max-w-[1600px] mx-auto px-8 py-24">
+          <div className="max-w-3xl">
+            <h2 className="text-3xl font-normal text-gray-900 mb-6">Areas We Cover</h2>
+            <p className="text-lg text-gray-600 leading-relaxed">
+              {areas.map(([area, href], index) => (
+                <span key={href}>
+                  <Link href={href} className="text-green-600 hover:text-green-700">
+                    Tree surgeon in {area}
+                  </Link>
+                  {index < areas.length - 1 ? ' · ' : ''}
+                </span>
+              ))}
+            </p>
           </div>
         </div>
       </div>

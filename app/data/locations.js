@@ -120,7 +120,11 @@ export const locations = [
       },
       {
         "question": "How much does it cost to remove a tree?",
-        "answer": "It depends on size, access and disposal. We visit and give a free written quote, with no obligation."
+        "answer": "It depends on size, access and disposal. We visit and give a free written quote, with no obligation.",
+        "link": {
+          "href": "/blog/how-much-does-it-cost-to-remove-a-tree-in-gloucester",
+          "text": "Read our guide: How much does it cost to remove a tree in Gloucester?"
+        }
       },
       {
         "question": "Do you deal with storm-damaged trees?",
