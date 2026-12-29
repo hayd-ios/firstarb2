@@ -61,6 +61,9 @@ export const metadata = {
       "max-snippet": -1,
     },
   },
+  verification: {
+    google: "x_VunEnlIEUy8upPQHM12s-_GfmmjwwtwdNwGxg9x7k",
+  },
 };
 
 // LocalBusiness schema. Deliberately no aggregateRating (self-serving review
