@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Image from 'next/image'
 import { services } from '@/app/data/services'
 import ServiceCard from '@/app/components/service-card'
 
@@ -55,6 +56,60 @@ export default function ServicesPage() {
             {services.map((service) => (
               <ServiceCard key={service.id} service={service} />
             ))}
+
+            {/* Wood Chip — sold by the truck load, no detail page */}
+            <div className="group bg-gray-50 rounded-3xl overflow-hidden">
+              <div className="relative aspect-[16/9] overflow-hidden">
+                <div className="absolute inset-0 bg-gray-900/10 group-hover:bg-gray-900/20 transition-colors z-10"></div>
+                <Image
+                  src="/assets/seo/google-08-climber-forst-chipper.jpg"
+                  alt="First Arb Först chipper producing wood chip during tree work"
+                  fill
+                  className="object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div className="p-8">
+                <h2 className="text-2xl font-normal text-gray-900 mb-4">
+                  Wood Chip
+                </h2>
+                <p className="text-gray-600 mb-6">
+                  We sell wood chip by the truck load, delivered locally for £90.
+                  Ideal for mulching beds, paths and chicken runs — just give us a
+                  ring to arrange a drop.
+                </p>
+                <ul className="space-y-2">
+                  <li className="flex items-center text-gray-600">
+                    <svg className="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                    </svg>
+                    Truck load, delivered locally — £90
+                  </li>
+                  <li className="flex items-center text-gray-600">
+                    <svg className="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                    </svg>
+                    Fresh chip from our own tree work
+                  </li>
+                  <li className="flex items-center text-gray-600">
+                    <svg className="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                    </svg>
+                    Mulching beds, paths and chicken runs
+                  </li>
+                </ul>
+                <div className="mt-8">
+                  <a
+                    href="tel:01452904720"
+                    className="flex items-center text-green-600 font-medium hover:text-green-700"
+                  >
+                    Call 01452 904720
+                    <svg className="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
