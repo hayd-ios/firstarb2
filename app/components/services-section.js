@@ -69,6 +69,44 @@ const ServicesSection = () => {
                 </div>
               </Link>
             ))}
+
+            {/* Wood Chip — sold by the truck load, no detail page */}
+            <div className="group">
+              <div className="bg-white rounded-3xl overflow-hidden border border-gray-200 hover:border-green-500 transition-colors">
+                <div className="relative aspect-[4/3] overflow-hidden">
+                  <Image
+                    src="/assets/seo/google-08-climber-forst-chipper.jpg"
+                    alt="First Arb Först chipper producing wood chip during tree work"
+                    fill
+                    className="object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                </div>
+                <div className="p-8">
+                  <h3 className="text-xl font-medium text-gray-900 mb-3">
+                    Wood Chip
+                  </h3>
+                  <p className="text-gray-600 mb-6 leading-relaxed">
+                    We sell wood chip by the truck load, delivered locally for £90.
+                    Ideal for mulching beds, paths and chicken runs — just give us a
+                    ring to arrange a drop.
+                  </p>
+                  <a
+                    href="tel:01452904720"
+                    className="flex items-center text-green-500 font-medium hover:text-green-600"
+                  >
+                    Call 01452 904720
+                    <svg
+                      className="w-5 h-5 ml-2"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
           </div>
 
           {/* Call to Action */}
