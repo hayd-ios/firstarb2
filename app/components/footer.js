@@ -53,6 +53,7 @@ const Footer = () => {
             <h3 className="text-white font-medium mb-6">Quick Links</h3>
             <ul className="space-y-4">
               <li><Link href="/services" className="text-gray-400 hover:text-white transition-colors">Services</Link></li>
+              <li><Link href="/tpo-conservation-area-applications" className="text-gray-400 hover:text-white transition-colors">TPO &amp; Conservation Areas</Link></li>
               <li><Link href="/about" className="text-gray-400 hover:text-white transition-colors">About Us</Link></li>
               <li><Link href="/contact" className="text-gray-400 hover:text-white transition-colors">Contact</Link></li>
               <li><Link href="/quote" className="text-gray-400 hover:text-white transition-colors">Get a Quote</Link></li>

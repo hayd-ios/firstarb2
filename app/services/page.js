@@ -114,6 +114,25 @@ export default function ServicesPage() {
         </div>
       </div>
 
+      {/* Protected Trees */}
+      <div className="bg-white">
+        <div className="max-w-[1600px] mx-auto px-8 pb-24">
+          <div className="max-w-3xl">
+            <h2 className="text-3xl font-normal text-gray-900 mb-6">
+              Is your tree protected?
+            </h2>
+            <p className="text-lg text-gray-600 leading-relaxed">
+              If your tree has a Tree Preservation Order (TPO) or stands in a conservation
+              area, it needs the council&apos;s permission before any work is done. We check
+              the status of your tree and submit the application for you, free of charge.{' '}
+              <Link href="/tpo-conservation-area-applications" className="text-green-600 hover:text-green-700">
+                How TPO and conservation area applications work
+              </Link>
+            </p>
+          </div>
+        </div>
+      </div>
+
       {/* Areas We Cover */}
       <div className="bg-gray-50">
         <div className="max-w-[1600px] mx-auto px-8 py-24">
