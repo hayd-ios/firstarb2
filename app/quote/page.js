@@ -92,7 +92,7 @@ const QuotePage = () => {
   return (
     <main>
       {/* Hero Section */}
-      <div className="bg-gray-50 pt-20">
+      <div className="bg-gray-50 pt-[196px] md:pt-[300px]">
         <div className="max-w-[1600px] mx-auto px-8 py-24">
           <div className="max-w-3xl">
             <h1 className="text-4xl md:text-5xl font-normal text-gray-900 mb-6">

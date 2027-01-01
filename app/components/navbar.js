@@ -2,17 +2,24 @@
 
 import React, { useState } from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
 
   return (
-    <nav className="fixed w-full z-50 bg-gray-50">
+    <nav className="fixed w-full z-50 bg-white">
       <div className="max-w-[1600px] mx-auto px-8">
-        <div className="flex justify-between items-center h-20">
-          <Link href="/" aria-label="First Arb Tree Services — home" className="text-2xl font-medium">
-            <span className="text-green-500 font-bold">First</span>
-            <span className="text-gray-900">Arb</span>
+        <div className="relative flex justify-between items-center h-[196px] md:h-[300px]">
+          <Link href="/" aria-label="First Arb Tree Services — home" className="flex items-center shrink-0 mx-auto md:mx-0">
+            <Image
+              src="/first-arb-logo.png"
+              alt="First Arb Tree Services"
+              width={239}
+              height={239}
+              priority
+              className="h-[180px] w-[180px] md:h-[280px] md:w-[280px]"
+            />
           </Link>
 
           {/* Desktop Menu */}
@@ -33,7 +40,7 @@ const Navbar = () => {
           {/* Mobile Menu Button */}
           <button 
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="md:hidden p-2 rounded-lg hover:bg-gray-100"
+            className="md:hidden absolute right-0 top-1/2 -translate-y-1/2 p-2 rounded-lg hover:bg-gray-100"
           >
             {isMenuOpen ? (
               <svg className="w-6 h-6 text-gray-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -49,7 +56,7 @@ const Navbar = () => {
 
         {/* Mobile Menu */}
         <div 
-          className={`md:hidden absolute left-0 right-0 bg-gray-50 border-t border-gray-100 px-8 pt-4 pb-6 transition-all duration-300 ease-in-out ${
+          className={`md:hidden absolute left-0 right-0 bg-white border-t border-gray-100 px-8 pt-4 pb-6 transition-all duration-300 ease-in-out ${
             isMenuOpen ? 'opacity-100 translate-y-0' : 'opacity-0 -translate-y-2 pointer-events-none'
           }`}
         >
