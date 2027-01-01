@@ -11,6 +11,7 @@ const serviceLinks = [
   { href: '/services/emergency', title: 'Emergency Tree Work', description: 'Storm-damaged or dangerous trees — call 07821 908487, 24/7.' },
   { href: '/services/site-clearance', title: 'Site Clearance', description: 'Vegetation and site clearance for building work or land management.' },
   { href: '/services/tree-surveys', title: 'Tree Surveys & Reports', description: 'Tree condition and safety surveys, written up in a plain-English report.' },
+  { href: '/tpo-conservation-area-applications', title: 'TPO & Conservation Areas', description: 'Protected tree? We check its status and handle the council application free.' },
 ]
 
 export function locationMetadata(location) {
