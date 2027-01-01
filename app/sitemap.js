@@ -29,6 +29,7 @@ export default function sitemap() {
     entry('/services', 0.9),
     ...serviceIds.map((id) => entry(`/services/${id}`, 0.9)),
     entry('/tpo-conservation-area-applications', 0.8),
+    entry('/reviews', 0.8),
     ...locations.map((location) => entry(`/${location.slug}`, 0.9)),
     entry('/blog', 0.7),
     ...blogPosts.map((post) => entry(`/blog/${post.slug}`, 0.7)),
