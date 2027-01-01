@@ -19,7 +19,7 @@ export const metadata = {
 
 export default function PrivacyPolicy() {
     return (
-      <main className="bg-white text-gray-900 pt-20">
+      <main className="bg-white text-gray-900 pt-[196px] md:pt-[300px]">
         {/* Hero Section */}
         <div className="bg-gray-50">
           <div className="max-w-[1600px] mx-auto px-8 py-24">
