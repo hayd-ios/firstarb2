@@ -7,7 +7,7 @@ const WHATSAPP_URL =
 
 const Hero = () => {
   return (
-    <div className="bg-[#071a10] pt-[196px] md:pt-[300px]">
+    <div className="bg-[#071a10] pt-[156px] md:pt-[300px]">
       <section className="relative w-full overflow-hidden">
         <div className="relative h-[112vh] min-h-[760px] max-h-[1150px] sm:h-[82vh] sm:min-h-[560px] sm:max-h-[860px]">
           <Image

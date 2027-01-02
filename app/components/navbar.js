@@ -10,7 +10,7 @@ const Navbar = () => {
   return (
     <nav className="fixed w-full z-50 bg-white">
       <div className="max-w-[1600px] mx-auto px-8">
-        <div className="relative flex justify-between items-center h-[196px] md:h-[300px]">
+        <div className="relative flex justify-between items-center h-[156px] md:h-[300px]">
           <Link href="/" aria-label="First Arb Tree Services — home" className="flex items-center shrink-0 mx-auto md:mx-0">
             <Image
               src="/first-arb-logo.png"
@@ -18,7 +18,7 @@ const Navbar = () => {
               width={239}
               height={239}
               priority
-              className="h-[180px] w-[180px] md:h-[280px] md:w-[280px]"
+              className="h-[140px] w-[140px] md:h-[280px] md:w-[280px]"
             />
           </Link>
 
