@@ -9,17 +9,17 @@ const Hero = () => {
   return (
     <div className="bg-[#071a10] pt-[196px] md:pt-[300px]">
       <section className="relative w-full overflow-hidden">
-        <div className="relative h-[82vh] min-h-[560px] max-h-[860px]">
+        <div className="relative h-[112vh] min-h-[760px] max-h-[1150px] sm:h-[82vh] sm:min-h-[560px] sm:max-h-[860px]">
           <Image
             src="/assets/seo/gloucester-cathedral-climb.jpg"
             alt="First Arb climber in red at the top of a sectioned tree trunk, with Gloucester Cathedral tower behind"
             fill
-            className="object-cover object-[42%_10%]"
+            className="object-cover object-[28%_10%] sm:object-[42%_10%]"
             priority
           />
           {/* Dark green / black gradient overlay */}
           <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-[#071a10]/35 to-black/20" />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#071a10]/70 via-transparent to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#071a10]/50 via-transparent to-transparent sm:from-[#071a10]/70" />
 
           <div className="absolute inset-0">
             <div className="max-w-[1600px] mx-auto px-6 sm:px-8 h-full flex flex-col justify-end pb-14 sm:pb-20">
