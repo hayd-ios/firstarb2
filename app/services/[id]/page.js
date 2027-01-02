@@ -93,7 +93,7 @@ export default async function ServicePage({ params }) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       {/* Hero Section */}
-      <div className="bg-gray-50 pt-[196px] md:pt-[300px]">
+      <div className="bg-gray-50 pt-[156px] md:pt-[300px]">
         <div className="max-w-[1600px] mx-auto px-8 py-24">
           <div className="max-w-3xl">
             <Link
