@@ -3,16 +3,61 @@ import Link from 'next/link'
 
 const ContactSection = () => {
   return (
+    <>
+    {/* Final CTA band */}
+    <section className="bg-gradient-to-r from-[#052e16] via-[#14532d] to-[#1a5632]">
+      <div className="max-w-[1600px] mx-auto px-6 sm:px-8 py-16 sm:py-20">
+        <div className="flex flex-col lg:flex-row lg:items-center gap-10">
+          <div className="flex-1">
+            <h2 className="text-3xl md:text-5xl font-extrabold text-white leading-tight tracking-tight mb-4">
+              Tell us about your tree
+            </h2>
+            <p className="text-lg text-green-100/90 leading-relaxed max-w-2xl">
+              Free, no-obligation quotes across Gloucestershire. Send us a photo of
+              the tree on WhatsApp for the quickest answer, or call us on{' '}
+              <a href="tel:+441452904720" className="font-semibold underline underline-offset-2 hover:text-green-200 transition-colors">01452 904720</a>{' '}
+              or Nik&rsquo;s mobile{' '}
+              <a href="tel:+447825638314" className="font-semibold underline underline-offset-2 hover:text-green-200 transition-colors">07825 638314</a>.
+            </p>
+          </div>
+          <div className="flex flex-col sm:flex-row lg:flex-col gap-4 shrink-0">
+            <Link
+              href="/quote"
+              className="inline-flex items-center justify-center bg-white text-[#14532d] font-bold px-8 py-4 rounded-full text-lg hover:bg-green-50 transition-colors"
+            >
+              Request a Quote
+              <svg
+                className="w-5 h-5 ml-2"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </Link>
+            <a
+              href="https://wa.me/447825638314?text=Hello%20First%20Arb%2C%20I%27d%20like%20a%20quote%20for%20some%20tree%20work.%20Here%27s%20a%20photo%20of%20the%20tree%3A"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center border-2 border-white/70 text-white font-bold px-8 py-4 rounded-full text-lg hover:bg-white/10 transition-colors"
+            >
+              Send a photo on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <div className="bg-white">
       <div className="max-w-[1600px] mx-auto px-8 py-24">
         <div className="flex flex-col gap-16">
           {/* Section Header */}
           <div className="flex flex-col md:flex-row gap-8 md:gap-16">
             <div className="md:w-1/3">
-              <div className="text-sm font-medium text-green-500 tracking-wide mb-4">
+              <div className="text-sm font-bold text-[#1a5632] tracking-[0.2em] mb-4">
                 GET IN TOUCH
               </div>
-              <h2 className="text-3xl md:text-4xl font-normal text-gray-900 leading-tight">
+              <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 leading-tight tracking-tight">
                 Ready to work with us?
               </h2>
             </div>
@@ -53,6 +98,12 @@ const ContactSection = () => {
                   <div>
                     <h3 className="font-medium text-gray-900 mb-1">Phone</h3>
                     <p className="text-gray-600">01452 904720</p>
+                    <p className="text-gray-600">
+                      Nik&rsquo;s mobile:{' '}
+                      <a href="tel:+447825638314" className="hover:text-green-600 transition-colors">
+                        07825 638314
+                      </a>
+                    </p>
                     <p className="text-gray-600">24/7 Emergency: 07821 908487</p>
                   </div>
                 </div>
@@ -152,6 +203,7 @@ const ContactSection = () => {
         </div>
       </div>
     </div>
+    </>
   )
 }
 

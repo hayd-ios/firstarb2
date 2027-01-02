@@ -43,10 +43,10 @@ const FAQSection = () => {
           {/* Section Header */}
           <div className="flex flex-col md:flex-row gap-8 md:gap-16">
             <div className="md:w-1/3">
-              <div className="text-sm font-medium text-green-500 tracking-wide mb-4">
+              <div className="text-sm font-bold text-[#1a5632] tracking-[0.2em] mb-4">
                 FAQ
               </div>
-              <h2 className="text-3xl md:text-4xl font-normal text-gray-900 leading-tight">
+              <h2 className="text-3xl md:text-5xl font-extrabold text-gray-900 leading-tight tracking-tight">
                 Common questions about our services
               </h2>
             </div>
@@ -94,12 +94,12 @@ const FAQSection = () => {
 
           {/* Contact CTA */}
           <div className="mt-8">
-            <div className="bg-gray-900 rounded-3xl p-8 md:p-12">
+            <div className="bg-[#14532d] rounded-3xl p-8 md:p-12">
               <div className="max-w-3xl mx-auto text-center">
-                <h3 className="text-2xl md:text-3xl font-normal text-white mb-4">
+                <h3 className="text-2xl md:text-3xl font-extrabold text-white mb-4">
                   Still have questions?
                 </h3>
-                <p className="text-gray-400 mb-8">
+                <p className="text-green-100/85 mb-8">
                   Our team is here to help. Contact us for expert advice and free quotes.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -112,9 +112,9 @@ const FAQSection = () => {
                     </svg>
                     Call Us
                   </a>
-                  <a 
-                    href="/contact" 
-                    className="inline-flex items-center justify-center bg-green-500 text-white px-8 py-4 rounded-full hover:bg-green-600 transition-colors"
+                  <a
+                    href="/contact"
+                    className="inline-flex items-center justify-center bg-green-500 text-white font-semibold px-8 py-4 rounded-full hover:bg-green-400 transition-colors"
                   >
                     <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
