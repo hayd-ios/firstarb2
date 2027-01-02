@@ -117,12 +117,6 @@ const Footer = () => {
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="text-gray-400 text-sm">
               © {new Date().getFullYear()} First Arb Tree Services. All rights reserved.
-              <span className="block sm:inline sm:ml-2 text-gray-500">
-                Website by Hayden —{' '}
-                <a href="https://amzn.eu/d/07fyUSj7" target="_blank" rel="noopener" className="hover:text-white transition-colors underline">
-                  see his books on Amazon
-                </a>
-              </span>
             </div>
             <div className="flex space-x-6 text-sm">
               <Link href="/privacy-policy" className="text-gray-400 hover:text-white transition-colors">
